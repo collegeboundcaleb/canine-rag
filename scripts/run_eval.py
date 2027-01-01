@@ -15,7 +15,7 @@ from canine_rag.rag.generator import GeminiGenerator
 from canine_rag.rag.retriever import SupabaseRetriever
 from canine_rag.rag.service import RagService
 
-DEFAULT_DATASET = Path("src/canine_rag/eval/golden_set.json")
+DEFAULT_DATASET = Path("eval/golden_set.json")
 
 
 def _positive_int(value: str) -> int:
