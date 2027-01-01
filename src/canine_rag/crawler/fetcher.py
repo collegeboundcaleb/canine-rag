@@ -105,3 +105,7 @@ class PoliteFetcher:
         if "text/html" not in response.headers.get("content-type", "").lower():
             return None
         return str(response.url), response.text
+
+    def fetch_json(self, url: str) -> tuple[object, httpx.Headers]:
+        response = self._fetch(url)
+        return response.json(), response.headers

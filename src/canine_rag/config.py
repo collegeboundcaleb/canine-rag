@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     robots_url: str = "https://canine.org/robots.txt"
     sitemap_url: str = "https://canine.org/sitemap_index.xml"
     crawler_user_agent: str = (
-        "CanineRAGPortfolioBot/0.1 (+https://github.com/collegeboundcaleb/canine-rag)"
+        "CanineRAGStudentProject/0.1 (+https://github.com/collegeboundcaleb/canine-rag)"
     )
     crawler_rate_limit_rps: float = Field(default=1.5, gt=0, le=2.0)
     request_timeout_seconds: float = 15.0
