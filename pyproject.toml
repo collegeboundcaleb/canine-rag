@@ -12,6 +12,7 @@ dependencies = [
     "protego>=0.7.0",
     "pydantic-settings>=2.16.4",
     "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
     "supabase>=3.0.0a1",
     "tenacity>=9.2.1",
 ]
