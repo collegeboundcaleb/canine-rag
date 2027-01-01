@@ -19,7 +19,11 @@ class Settings(BaseSettings):
     excluded_sitemaps: list[str] = Field(
         default_factory=lambda: ["cc-event-sitemap.xml", "testimonials-sitemap.xml"]
     )
-
+    supabase_url: str = ""
+    supabase_service_key: str = ""
+    gemini_api_key: str = ""
+    embedding_model: str = "gemini-embedding-2"
+    embedding_dimensions: int = 768
 
 @lru_cache
 def get_settings() -> Settings:

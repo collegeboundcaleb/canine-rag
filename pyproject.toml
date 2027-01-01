@@ -5,10 +5,14 @@ description = "Incremental web-scraping RAG app for canine.org"
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "google-genai>=1.20.0",
     "httpx>=0.29.0",
+    "lxml>=6.2.1",
     "protego>=0.7.0",
     "pydantic-settings>=2.16.4",
     "python-dotenv>=1.2.5",
+    "supabase>=3.0.0a1",
     "tenacity>=9.2.1",
 ]
 
