@@ -54,6 +54,12 @@ class GeminiEmbedder:
 
     def _embed(self, contents: str | list[str], expected_count: int) -> list[list[float]]:
         """Call Gemini with retries and verify one non-empty vector per input."""
+        # Separate Content objects prevent Gemini from aggregating a batch.
+        payload = (
+            [types.Content(parts=[types.Part.from_text(text=text)]) for text in contents]
+            if isinstance(contents, list)
+            else contents
+        )
         retrying = Retrying(
             retry=retry_if_exception(_is_retryable),
             # max_retries counts retries after the initial request.
@@ -64,7 +70,7 @@ class GeminiEmbedder:
         response = retrying(
             self._client.models.embed_content,
             model=self._model,
-            contents=contents,
+            contents=payload,
             config=types.EmbedContentConfig(output_dimensionality=self._dimensions),
         )
         # A missing or extra vector would misalign chunks and embeddings.
