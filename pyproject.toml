@@ -1,0 +1,26 @@
+[project]
+name = "canine-rag"
+version = "0.1.0"
+description = "Incremental web-scraping RAG app for canine.org"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "httpx>=0.29.0",
+    "protego>=0.7.0",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.5",
+    "tenacity>=9.2.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/canine_rag"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
