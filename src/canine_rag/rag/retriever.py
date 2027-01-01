@@ -19,6 +19,8 @@ class SupabaseRetriever:
     def retrieve(
         self, query: str, top_k: int = 5, min_similarity: float = 0.0
     ) -> list[RetrievedChunk]:
+        if not query.strip():
+            return []
         embedding = self._embedder.embed_query(query)
         response = self._client.rpc(
             "match_chunks",
