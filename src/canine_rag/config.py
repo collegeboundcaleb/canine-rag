@@ -25,6 +25,10 @@ class Settings(BaseSettings):
     embedding_model: str = "gemini-embedding-2"
     embedding_dimensions: int = 768
 
+    generation_model: str = "gemini-3.5-flash-lite"
+    rag_top_k: int = 5
+    rag_min_similarity: float = 0.35
+
 @lru_cache
 def get_settings() -> Settings:
     return Settings()

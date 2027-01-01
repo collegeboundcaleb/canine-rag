@@ -13,12 +13,12 @@ from canine_rag.processing.chunker import TextChunk
 
 
 def _is_retryable(exc: BaseException) -> bool:
-    """Retry rate limits and server errors, but not other API or client errors."""
-    return (
-        isinstance(exc, errors.APIError)
-        and exc.code is not None
-        and (exc.code == 429 or exc.code >= 500)
-    )
+    """Retry per-minute rate limits and server errors, but not daily quota errors."""
+    if not isinstance(exc, errors.APIError) or exc.code is None:
+        return False
+    if exc.code == 429 and "PerDay" in str(exc):
+        return False
+    return exc.code == 429 or exc.code >= 500
 
 
 class GeminiEmbedder:
