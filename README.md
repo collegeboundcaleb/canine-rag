@@ -29,7 +29,7 @@ A production-style Retrieval-Augmented Generation (RAG) application that answers
 ```mermaid
 flowchart TB
     subgraph Indexing["Incremental Indexing Pipeline (scripts/run_sync.py)"]
-        A["canine.org<br/>(robots.txt + Sitemap / WP API)"] --> B["extractor.py<br/>HTML Cleanup + Heading Sections<br/>+ SHA-256 Content Hash"]
+        A["canine.org<br/>(robots.txt + WordPress REST API)"] --> B["extractor.py<br/>HTML Cleanup + Heading Sections<br/>+ SHA-256 Content Hash"]
         B --> C{"Hash Changed?"}
         C -- "Unchanged" --> D["Skip (0 API calls)"]
         C -- "New / Modified" --> E["chunker.py<br/>Section-Scoped Overlap Chunks"]
@@ -55,11 +55,11 @@ flowchart TB
 
 Retrieval and grounding quality are measured via `scripts/run_eval.py` against a curated golden dataset (`eval/golden_set.json`) covering answerable `canine.org` questions (puppy raising, service dogs, veterans, hearing/facility dogs, eligibility, locations) alongside out-of-scope and adversarial refusal traps (veterinary dosing, competitor organizations, legal drafting, and prompt injection).
 
-| Run | Cases | `min_similarity` | Recall@5 | MRR | Refusal Accuracy | Citation Validity | P50 Latency | P95 Latency |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Initial Smoke Baseline | 10 | `0.35` | 66.7%* | 0.500 | **100.0%** | **100.0%** | 1,860 ms | 8,219 ms |
-| Full Golden Baseline | 20 | `0.35` | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* |
-| Tuned (`min_similarity` + `thinking_budget=0`) | 20 | `0.75` | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* |
+| Run | Status | Cases | `min_similarity` | Recall@5 | MRR | Refusal Accuracy | Citation Validity | P50 Latency | P95 Latency |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Initial Smoke Baseline | Completed | 10 | `0.35` | 66.7%* | 0.500 | **100.0%** | **100.0%** | 1,860 ms | 8,219 ms |
+| Full Golden Baseline | Planned | 20 | `0.35` | — | — | — | — | — | — |
+| Tuned Threshold Run | Planned | 20 | `0.75` | — | — | — | — | — | — |
 
 *\*In the initial 10-case smoke test, both recall misses were canonical FAQ/program URLs (`puppy-raiser-faqs/` at `0.881` and `service-dogs-for-veterans/` at `0.911`) that outperformed the starter URL list and were incorporated into the expanded 20-case golden set.*
 
@@ -94,7 +94,8 @@ canine-rag/
 │   ├── golden_set.json             # 20-case labeled evaluation dataset (14 answerable, 6 refusal traps)
 │   └── results_baseline.json       # Saved benchmark artifacts for dashboard & diffing
 ├── scripts/
-│   ├── run_sync.py                 # Incremental canine.org indexing CLI
+│   ├── dry_run_crawl.py            # WordPress API pages/posts crawl preview
+│   ├── run_sync.py                 # Incremental canine.org WordPress API indexing CLI
 │   ├── ask_cli.py                  # Interactive CLI for single-question RAG verification
 │   └── run_eval.py                 # Evaluation runner CLI (--top-k, --min-similarity, --output)
 ├── src/canine_rag/
@@ -118,7 +119,7 @@ canine-rag/
 
 ### 2. Install & Configure
 ```bash
-git clone [https://github.com/collegeboundcaleb/canine-rag.git](https://github.com/collegeboundcaleb/canine-rag.git)
+git clone https://github.com/collegeboundcaleb/canine-rag.git
 cd canine-rag
 uv sync --dev
 cp .env.example .env
@@ -126,7 +127,7 @@ cp .env.example .env
 
 Fill in `.env`:
 ```env
-SUPABASE_URL=[https://your-project.supabase.co](https://your-project.supabase.co)
+SUPABASE_URL=https://your-project.supabase.co
 SUPABASE_SERVICE_KEY=your-service-role-key
 GEMINI_API_KEY=your-gemini-api-key
 ```
