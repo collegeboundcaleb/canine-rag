@@ -58,3 +58,8 @@ as $$
 $$;
 alter table pages enable row level security;
 alter table chunks enable row level security;
+
+grant usage on schema public to service_role;
+grant select, insert, update, delete on table public.pages, public.chunks to service_role;
+grant usage, select on all sequences in schema public to service_role;
+grant execute on function public.match_chunks(vector, int, float) to service_role;

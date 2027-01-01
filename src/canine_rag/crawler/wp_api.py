@@ -34,7 +34,10 @@ def fetch_wp_documents(
     fetch_json: Callable[[str], tuple[object, Mapping[str, str]]],
     policy: UrlPolicy,
     per_page: int = 50,
+    limit: int | None = None,
 ) -> list[CrawledDocument]:
+    if limit is not None and limit <= 0:
+        raise ValueError("limit must be positive")
     documents: list[CrawledDocument] = []
     seen_urls: set[str] = set()
     page = 1
@@ -76,6 +79,8 @@ def fetch_wp_documents(
                 )
             )
             seen_urls.add(normalized_url)
+            if limit is not None and len(documents) >= limit:
+                return documents
 
         if page >= total_pages:
             return documents
