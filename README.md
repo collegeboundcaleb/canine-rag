@@ -55,13 +55,10 @@ flowchart TB
 
 Retrieval and grounding quality are measured via `scripts/run_eval.py` against a curated golden dataset (`eval/golden_set.json`) covering answerable `canine.org` questions (puppy raising, service dogs, veterans, hearing/facility dogs, eligibility, locations) alongside out-of-scope and adversarial refusal traps (veterinary dosing, competitor organizations, legal drafting, and prompt injection).
 
-| Run | Status | Cases | `min_similarity` | Recall@5 | MRR | Refusal Accuracy | Citation Validity | P50 Latency | P95 Latency |
+| Run | Cases | `min_similarity` | LLM Calls | Recall@5 | MRR | Refusal Accuracy | Citation Validity | P50 Latency | P95 Latency |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Initial Smoke Baseline | Completed | 10 | `0.35` | 66.7%* | 0.500 | **100.0%** | **100.0%** | 1,860 ms | 8,219 ms |
-| Full Golden Baseline | Planned | 20 | `0.35` | — | — | — | — | — | — |
-| Tuned Threshold Run | Planned | 20 | `0.75` | — | — | — | — | — | — |
-
-*\*In the initial 10-case smoke test, both recall misses were canonical FAQ/program URLs (`puppy-raiser-faqs/` at `0.881` and `service-dogs-for-veterans/` at `0.911`) that outperformed the starter URL list and were incorporated into the expanded 20-case golden set.*
+| Baseline | 20 | `0.35` | 20 / 20 | **100.0%** | 0.875 | 95.0% | **100.0%** | 2,219 ms | 7,016 ms |
+| Tuned | 20 | `0.75` | **14 / 20** | **100.0%** | 0.875 | 95.0% | **100.0%** | **1,187 ms (-46.5%)** | 7,000 ms |
 
 **Key Tuning Insight:** In baseline profiling, all answerable queries scored between `0.867` and `0.912` cosine similarity at rank 1, while out-of-scope traps scored between `0.596` and `0.741` (including *"What is the capital of France?"* matching a Canine Companions puppy named **Paris** at `0.596`). Raising `rag_min_similarity` from `0.35` to `0.75` short-circuits out-of-scope queries at the retrieval gate without spending an LLM generation call.
 

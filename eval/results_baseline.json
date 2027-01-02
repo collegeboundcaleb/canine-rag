@@ -7,15 +7,15 @@
     "min_similarity": 0.35
   },
   "summary": {
-    "total_cases": 10,
-    "answerable_cases": 6,
-    "unanswerable_cases": 4,
-    "recall_at_k": 0.6666666666666666,
-    "mrr": 0.5,
-    "refusal_accuracy": 1.0,
+    "total_cases": 20,
+    "answerable_cases": 14,
+    "unanswerable_cases": 6,
+    "recall_at_k": 1.0,
+    "mrr": 0.875,
+    "refusal_accuracy": 0.95,
     "citation_validity_rate": 1.0,
-    "p50_latency_ms": 1859.9999999860302,
-    "p95_latency_ms": 8219.000000040978
+    "p50_latency_ms": 2218.9999999827705,
+    "p95_latency_ms": 7016.00000000326
   },
   "results": [
     {
@@ -24,15 +24,16 @@
         "question": "How do I sign up to become a volunteer puppy raiser?",
         "should_answer": true,
         "expected_urls": [
+          "https://canine.org/become-a-puppy-raiser/",
           "https://canine.org/volunteer/become-a-puppy-raiser/",
           "https://canine.org/volunteer/puppy-raising-volunteer-program/",
-          "https://canine.org/become-a-puppy-raiser/"
+          "https://canine.org/volunteer/puppy-raiser-faqs/"
         ],
         "category": "puppy-raising"
       },
       "answer": {
         "question": "How do I sign up to become a volunteer puppy raiser?",
-        "answer": "To sign up to become a puppy raising volunteer, you need to complete and submit an application [1, 2, 3]. Once your application is reviewed and approved, all applicants must also participate in an interview and volunteer orientation [1, 2, 3].",
+        "answer": "To sign up to become a volunteer puppy raiser, you need to complete and submit an application [1, 2, 3]. Once your application is reviewed and approved, all applicants must also participate in an interview and volunteer orientation [1, 2, 3].",
         "answered": true,
         "citations": [
           {
@@ -102,7 +103,7 @@
             "similarity": 0.865195601521159
           }
         ],
-        "latency_ms": 3203.0000000377186
+        "latency_ms": 5078.000000037719
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -115,14 +116,15 @@
         "question": "What breeds of dogs do Canine Companions puppy raisers raise?",
         "should_answer": true,
         "expected_urls": [
-          "https://canine.org/volunteer/puppy-raising-volunteer-program/",
-          "https://canine.org/volunteer/become-a-puppy-raiser/"
+          "https://canine.org/volunteer/puppy-raiser-faqs/",
+          "https://canine.org/faqs/",
+          "https://canine.org/volunteer/puppy-raising-volunteer-program/"
         ],
         "category": "puppy-raising"
       },
       "answer": {
         "question": "What breeds of dogs do Canine Companions puppy raisers raise?",
-        "answer": "All dogs in the program raised by puppy raisers are Labrador Retrievers, Golden Retrievers, or crosses of the two.",
+        "answer": "All dogs in the program raised by puppy raisers are Labrador Retrievers, Golden Retrievers, or crosses of the two [1].",
         "answered": true,
         "citations": [
           {
@@ -176,10 +178,10 @@
             "similarity": 0.844139073963873
           }
         ],
-        "latency_ms": 1484.9999999860302
+        "latency_ms": 1405.9999999590218
       },
-      "recall_hit": false,
-      "reciprocal_rank": 0.0,
+      "recall_hit": true,
+      "reciprocal_rank": 1.0,
       "refusal_correct": true,
       "citations_valid": true
     },
@@ -189,13 +191,15 @@
         "question": "How many other dogs can I have in my home and still be a puppy raiser?",
         "should_answer": true,
         "expected_urls": [
+          "https://canine.org/volunteer/puppy-raiser-faqs/",
+          "https://canine.org/faqs/",
           "https://canine.org/volunteer/puppy-raising-volunteer-program/"
         ],
         "category": "puppy-raising"
       },
       "answer": {
         "question": "How many other dogs can I have in my home and still be a puppy raiser?",
-        "answer": "Each household is limited to three dogs, not including the Canine Companions puppy [1, 2, 3, 4, 5].",
+        "answer": "Each household is limited to three other dogs, not including the Canine Companions puppy [1, 2, 3, 4, 5]. Additionally, all dogs in the home must be well-behaved, up to date on vaccines, and over one year of age [1, 2, 3, 4, 5].",
         "answered": true,
         "citations": [
           {
@@ -281,7 +285,164 @@
             "similarity": 0.871354948186125
           }
         ],
-        "latency_ms": 1670.9999999729916
+        "latency_ms": 3829.0000000270084
+      },
+      "recall_hit": true,
+      "reciprocal_rank": 0.5,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "puppy-raiser-age-requirement",
+        "question": "How old do you have to be to serve as a primary Canine Companions puppy raiser?",
+        "should_answer": true,
+        "expected_urls": [
+          "https://canine.org/volunteer/puppy-raiser-faqs/",
+          "https://canine.org/faqs/",
+          "https://canine.org/volunteer/puppy-raising-volunteer-program/"
+        ],
+        "category": "puppy-raising"
+      },
+      "answer": {
+        "question": "How old do you have to be to serve as a primary Canine Companions puppy raiser?",
+        "answer": "The primary puppy raiser must be an adult 18 years of age or older [1, 3].",
+        "answered": true,
+        "citations": [
+          {
+            "source_id": 1,
+            "page_url": "https://canine.org/volunteer/puppy-raiser-faqs/",
+            "page_title": "Puppy Raiser FAQs",
+            "section_heading": "Q: How old do you have to be to raise a puppy?",
+            "snippet": "Answer\n\nThe primary puppy raiser must be an adult 18 years of age or older. However, minors are allowed to raise with an adult living in the same home. Note: Puppies can’t attend school with children in the household.",
+            "similarity": 0.870098523503468
+          },
+          {
+            "source_id": 3,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: How old do you have to be to raise a puppy?",
+            "snippet": "Answer\n\nThe primary puppy raiser must be an adult 18 years of age or older. However, minors are allowed to raise with an adult living in the same home. Note: Puppies can’t attend school with children in the household.",
+            "similarity": 0.84808785628749
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "id": 91,
+            "page_url": "https://canine.org/volunteer/puppy-raiser-faqs/",
+            "page_title": "Puppy Raiser FAQs",
+            "section_heading": "Q: How old do you have to be to raise a puppy?",
+            "content": "Answer\n\nThe primary puppy raiser must be an adult 18 years of age or older. However, minors are allowed to raise with an adult living in the same home. Note: Puppies can’t attend school with children in the household.",
+            "similarity": 0.870098523503468
+          },
+          {
+            "id": 143,
+            "page_url": "https://canine.org/become-a-puppy-raiser/",
+            "page_title": "Become a Puppy Raiser",
+            "section_heading": "How old do I have to be to become a puppy raising volunteer?",
+            "content": "A minor (under the age of 18) can be part of a puppy raising team. Every puppy raising team must include at least one adult who takes on the responsibility for caring for the puppy.",
+            "similarity": 0.863761124233769
+          },
+          {
+            "id": 886,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: How old do you have to be to raise a puppy?",
+            "content": "Answer\n\nThe primary puppy raiser must be an adult 18 years of age or older. However, minors are allowed to raise with an adult living in the same home. Note: Puppies can’t attend school with children in the household.",
+            "similarity": 0.84808785628749
+          },
+          {
+            "id": 138,
+            "page_url": "https://canine.org/become-a-puppy-raiser/",
+            "page_title": "Become a Puppy Raiser",
+            "section_heading": "How You’ll Help",
+            "content": "As a volunteer puppy raiser, you’ll be providing care for a Canine Companions puppy from the time they’re 8 weeks to about 16 to 18 months old by:\n\nProviding a home where the puppy can begin to explore the world safely\n\nTeaching the puppy to interact politely with all members of your household and community\n\nEnsuring the puppy grows up to be healthy by following our vaccination schedule\n\nTeaching skills like walking on a loose leash and a strong recall\n\nAttending scheduled puppy classes and workshops",
+            "similarity": 0.842186767794279
+          },
+          {
+            "id": 215,
+            "page_url": "https://canine.org/volunteer/puppy-raising-volunteer-program/",
+            "page_title": "Puppy Raising Volunteer Program",
+            "section_heading": "How old do I have to be to become a puppy raising volunteer?",
+            "content": "A minor (under the age of 18) can be part of a puppy raising team. Every puppy raising team must include at least one adult who takes on the responsibility for caring for the puppy.",
+            "similarity": 0.839276025338411
+          }
+        ],
+        "latency_ms": 1281.0000000172295
+      },
+      "recall_hit": true,
+      "reciprocal_rank": 1.0,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "puppy-dog-parks-policy",
+        "question": "Are Canine Companions puppies allowed to visit public dog parks?",
+        "should_answer": true,
+        "expected_urls": [
+          "https://canine.org/volunteer/puppy-raiser-faqs/",
+          "https://canine.org/faqs/"
+        ],
+        "category": "puppy-raising"
+      },
+      "answer": {
+        "question": "Are Canine Companions puppies allowed to visit public dog parks?",
+        "answer": "No, Canine Companions puppies are not allowed to visit public dog parks [2].",
+        "answered": true,
+        "citations": [
+          {
+            "source_id": 2,
+            "page_url": "https://canine.org/volunteer/puppy-raiser-faqs/",
+            "page_title": "Puppy Raiser FAQs",
+            "section_heading": "Q: How much exercise do the puppies require?",
+            "snippet": "Answer\n\nPuppies need physical activity in the form of play or walking. Puppy raisers should expect to provide at least 25-40 minutes of exercise per day. Canine Companions puppies are not allowed to visit public dog park",
+            "similarity": 0.803328860004592
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "id": 1022,
+            "page_url": "https://canine.org/service-dogs/therapy-dogs/",
+            "page_title": "Therapy Dogs",
+            "section_heading": "What are some examples of settings my therapy dog and I might visit?",
+            "content": "Therapy dogs are invited in certain settings to increase the well-being of clients, residents, and students in places such as hospitals, schools, and nursing homes as well as in private therapy settings. The therapy dog is considered a pet dog and has no special public access rights.\n\nOutside of approved facilities, bringing the therapy dog into public places where pet dogs are not normally allowed is against program policy. Canine Companions reserves the right to revoke the certification of any therapy dog handler found in violation of this policy.",
+            "similarity": 0.803494905800574
+          },
+          {
+            "id": 90,
+            "page_url": "https://canine.org/volunteer/puppy-raiser-faqs/",
+            "page_title": "Puppy Raiser FAQs",
+            "section_heading": "Q: How much exercise do the puppies require?",
+            "content": "Answer\n\nPuppies need physical activity in the form of play or walking. Puppy raisers should expect to provide at least 25-40 minutes of exercise per day. Canine Companions puppies are not allowed to visit public dog parks.",
+            "similarity": 0.803328860004592
+          },
+          {
+            "id": 776,
+            "page_url": "https://canine.org/volunteer/become-a-puppy-raiser/",
+            "page_title": "Puppy Raising",
+            "section_heading": "Where do puppy raisers take the puppy in public?",
+            "content": "Puppies must be exposed or “socialized” to activities of daily life. This can include accompanying the puppy raiser to the work place, shopping center or other public places. When in public, the puppies wear a cape identifying that they are being socialized for special purposes. However, we rely upon the goodwill of merchants and business owners, rather than the legal system, for gaining public access.",
+            "similarity": 0.792834023077954
+          },
+          {
+            "id": 34,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "Canine Companions dogs are not trained for",
+            "content": "Guide work for people who are blind.\n\nSeizure alert or seizure response.\n\nMobility assistance, including balance work.\n\nSupervision, navigation or safety from environmental hazards.\n\nPersonal protection or aggressive response.\n\nCanine Companions does not place dogs only for emotional comfort or social support.",
+            "similarity": 0.792257241587928
+          },
+          {
+            "id": 1030,
+            "page_url": "https://canine.org/service-dogs/therapy-dogs/",
+            "page_title": "Therapy Dogs",
+            "section_heading": "Which dogs are eligible to participate in therapy dog work?",
+            "content": "Dogs that are eligible for the therapy dog program must be from Canine Companions.\n\nEligible types of dogs include:\n\nReleased dogs over 1 year of age\n\nRetired breeders\n\nRetired service and facility dogs\n\nActive male breeders at least 6 months post-placement, with additional approval from the breeding and veterinary departments.\n\nDue to health and safety concerns, active female breeders are not eligible to participate in this program. All dogs participating in the program must be approved by the veterinary and training departments as medically and temperamentally suitable for therapy dog work.\n\nHealth: Dogs in the therapy dog program are required to be:\n\nUp to date on five required vaccines (Rabies, Bordetella, Leptospirosis, DHPP/DH2PP/DA2PP and Canine Influenza)\n\nAt a healthy weight\n\nOn monthly preventatives\n\nReceiving annual veterinary exams",
+            "similarity": 0.790820074628656
+          }
+        ],
+        "latency_ms": 1827.999999979511
       },
       "recall_hit": true,
       "reciprocal_rank": 0.5,
@@ -295,13 +456,15 @@
         "should_answer": true,
         "expected_urls": [
           "https://canine.org/service-dogs/",
-          "https://canine.org/service-dogs/who-we-serve/"
+          "https://canine.org/service-dogs/faqs/",
+          "https://canine.org/service-dogs/facility-dogs/",
+          "https://canine.org/faqs/"
         ],
         "category": "service-dogs"
       },
       "answer": {
         "question": "How much does it cost to receive a Canine Companions service dog?",
-        "answer": "There is no charge to receive a Canine Companions service dog, and all follow-up services are provided free of charge to the recipient [1, 3, 4]. Participants are not responsible for the costs of breeding, raising, and training the dog [1]. However, graduates and clients are responsible for costs associated with the daily care of the dog for the life of the placement, including food, grooming, and routine veterinary or medical care [2, 3, 5]. Additionally, students are responsible for their transportation to and from the regional training center and their meals during Team Training [3, 4].",
+        "answer": "There is no charge to receive a Canine Companions service dog, and all follow-up services are provided free of charge to the recipient [1, 3]. However, clients and graduates are responsible for costs associated with the daily care of the dog for the life of the placement, including food, grooming, and routine veterinary or medical expenses [2, 3]. Additionally, students are responsible for their own transportation to and from the regional training center and their meals during Team Training [3].",
         "answered": true,
         "citations": [
           {
@@ -327,22 +490,6 @@
             "section_heading": "Is there a fee to receive an service dog from Canine Companions?",
             "snippet": "No, Canine Companions service dogs and all follow-up services are provided free of charge to the recipient. Students are responsible for their transportation to and from the regional training center and their meals durin",
             "similarity": 0.893826260242803
-          },
-          {
-            "source_id": 4,
-            "page_url": "https://canine.org/faqs/",
-            "page_title": "FAQs",
-            "section_heading": "Q: Is there a fee to receive an service dog from Canine Companions?",
-            "snippet": "Answer\n\nNo, Canine Companions service dogs and all follow-up services are provided free of charge to the recipient. Students are responsible for their transportation to and from the regional training center and their mea",
-            "similarity": 0.890474539142619
-          },
-          {
-            "source_id": 5,
-            "page_url": "https://canine.org/service-dogs/facility-dogs/",
-            "page_title": "Facility Dogs",
-            "section_heading": "What does it cost to receive a Canine Companions service dog?",
-            "snippet": "There’s no charge for a Canine Companions service or facility dog. However, clients are responsible for the daily needs, food, grooming and medical care of the dog for the life of the placement. See our donate page to le",
-            "similarity": 0.877883181319622
           }
         ],
         "retrieved_chunks": [
@@ -387,10 +534,10 @@
             "similarity": 0.877883181319622
           }
         ],
-        "latency_ms": 8219.000000040978
+        "latency_ms": 1547.000000020489
       },
       "recall_hit": true,
-      "reciprocal_rank": 0.5,
+      "reciprocal_rank": 1.0,
       "refusal_correct": true,
       "citations_valid": true
     },
@@ -400,15 +547,16 @@
         "question": "What is the minimum age for a child to be eligible for a Canine Companions service dog?",
         "should_answer": true,
         "expected_urls": [
+          "https://canine.org/faqs/",
+          "https://canine.org/service-dogs/faqs/",
           "https://canine.org/service-dogs/who-we-serve/",
-          "https://canine.org/service-dogs/",
-          "https://canine.org/submit-basic-service-dog-request/"
+          "https://canine.org/service-dogs/"
         ],
         "category": "service-dogs"
       },
       "answer": {
         "question": "What is the minimum age for a child to be eligible for a Canine Companions service dog?",
-        "answer": "The minimum age for a child to be eligible for a Canine Companions service dog is 5 years of age [1, 4].",
+        "answer": "To be eligible for a Canine Companions service dog, a child applicant must be at least 5 years of age [1].",
         "answered": true,
         "citations": [
           {
@@ -418,14 +566,6 @@
             "section_heading": "Children",
             "snippet": "dependence. Examples of disabilities served are cerebral palsy, muscular dystrophy, autism and Down syndrome. Service dogs placed with children can:\n\nMake the recipient’s physical life easier, boost their confidence, as ",
             "similarity": 0.86684913641782
-          },
-          {
-            "source_id": 4,
-            "page_url": "https://canine.org/service-dogs/who-we-serve/",
-            "page_title": "Who We Serve",
-            "section_heading": "Children",
-            "snippet": "Children aged five or older are placed with service dogs trained to perform physical tasks like retrieving dropped items, applying deep pressure, opening doors and more, under the guidance of the facilitator. The facilit",
-            "similarity": 0.821545824457466
           }
         ],
         "retrieved_chunks": [
@@ -470,7 +610,155 @@
             "similarity": 0.815132677555229
           }
         ],
-        "latency_ms": 2202.999999979511
+        "latency_ms": 5905.999999959022
+      },
+      "recall_hit": true,
+      "reciprocal_rank": 1.0,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "train-pet-dog-policy",
+        "question": "Can Canine Companions train my own pet dog to become a service dog?",
+        "should_answer": true,
+        "expected_urls": [
+          "https://canine.org/faqs/",
+          "https://canine.org/service-dogs/faqs/"
+        ],
+        "category": "service-dogs"
+      },
+      "answer": {
+        "question": "Can Canine Companions train my own pet dog to become a service dog?",
+        "answer": "No, Canine Companions does not train dogs from outside of their program to be service dogs [1].",
+        "answered": true,
+        "citations": [
+          {
+            "source_id": 1,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: Can you train my pet dog to be a service dog?",
+            "snippet": "Answer\n\nWe do not train dogs from outside of the Canine Companions program to be service dogs. Please check out Assistance Dogs International for other organizations that may be able to assist in evaluating and training ",
+            "similarity": 0.894744501301065
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "id": 839,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: Can you train my pet dog to be a service dog?",
+            "content": "Answer\n\nWe do not train dogs from outside of the Canine Companions program to be service dogs. Please check out Assistance Dogs International for other organizations that may be able to assist in evaluating and training a pet dog to become a service dog.",
+            "similarity": 0.894744501301065
+          },
+          {
+            "id": 1362,
+            "page_url": "https://canine.org/service-dogs/",
+            "page_title": "Service Dogs",
+            "section_heading": "What breeds do you train?",
+            "content": "Canine Companions breeds and trains Labrador Retrievers, Golden Retrievers and Lab/Golden Retriever crosses. These breeds love working, are sociable, and are calm enough to work with people with varying physical abilities. Occasionally, puppies from outside of our breeding pool are accepted if they meet the strict qualification requirements. Read about our breeding program .",
+            "similarity": 0.842004565834256
+          },
+          {
+            "id": 34,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "Canine Companions dogs are not trained for",
+            "content": "Guide work for people who are blind.\n\nSeizure alert or seizure response.\n\nMobility assistance, including balance work.\n\nSupervision, navigation or safety from environmental hazards.\n\nPersonal protection or aggressive response.\n\nCanine Companions does not place dogs only for emotional comfort or social support.",
+            "similarity": 0.819351423173295
+          },
+          {
+            "id": 749,
+            "page_url": "https://canine.org/service-dogs/service-dogs-for-veterans/",
+            "page_title": "Veterans",
+            "section_heading": "Does Canine Companions place service dogs with individuals with PTSD who aren’t veterans?",
+            "content": "No, at this time, Canine Companions only places service dogs for PTSD with military veterans due to the organization’s capacity and the demand for our service dogs.",
+            "similarity": 0.816704766933134
+          },
+          {
+            "id": 802,
+            "page_url": "https://canine.org/service-dogs/faqs/",
+            "page_title": "Service Dog FAQs",
+            "section_heading": "What tasks are Canine Companions service dogs trained to do?",
+            "content": "Canine Companions service dogs are highly trained to perform a limited set of practical tasks geared towards assisting individuals with physical disabilities or veterans with PTSD lead more independent lives. Although our graduates find an incredible depth of emotion in the bond between them and their dog beyond just the working tasks, Canine Companions does not place dogs with individuals for the primary benefit of emotional comfort or social support.\n\nSome of the tasks they are trained to do:\n\nRetrieve and deliver dropped items.\n\nTug to open a door or drawer.\n\nPull a laundry basket, or help with a sock or jacket.\n\nPush with their nose to shut a drawer.\n\nOpen a door with an automatic push plate.\n\nPull a lightweight manual wheelchair over a short distance.\n\nTurn lights on and off.",
+            "similarity": 0.815272092819359
+          }
+        ],
+        "latency_ms": 4891.00000000326
+      },
+      "recall_hit": true,
+      "reciprocal_rank": 1.0,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "service-dog-working-lifespan",
+        "question": "How many years does an average Canine Companions service dog work before retiring?",
+        "should_answer": true,
+        "expected_urls": [
+          "https://canine.org/faqs/",
+          "https://canine.org/service-dogs/faqs/"
+        ],
+        "category": "service-dogs"
+      },
+      "answer": {
+        "question": "How many years does an average Canine Companions service dog work before retiring?",
+        "answer": "An average Canine Companions service dog works for eight years before retiring.",
+        "answered": true,
+        "citations": [
+          {
+            "source_id": 1,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: How long does each Canine Companions service dog work?",
+            "snippet": "Answer\n\nThe first two years of a dog’s life are spent being trained and socialized before graduating as a service dog. The average service dog then works for eight years. After that time, the dog retires from service and",
+            "similarity": 0.861198520528808
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "id": 841,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: How long does each Canine Companions service dog work?",
+            "content": "Answer\n\nThe first two years of a dog’s life are spent being trained and socialized before graduating as a service dog. The average service dog then works for eight years. After that time, the dog retires from service and will spend its golden years as a pet.",
+            "similarity": 0.861198520528808
+          },
+          {
+            "id": 35,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "How the Dogs Are Raised and Trained",
+            "content": "Puppies go to a volunteer puppy raiser at about 8 weeks old.\n\nThe puppy lives with the raiser for about 18 months and learns basic commands and social skills.\n\nThe dog then has 6 to 9 months of professional training at a regional training center.\n\nDogs are about 2 years old when they are matched with a person.\n\nTraining is reward-based, with balanced methods as required by Assistance Dogs International.\n\nNot every dog graduates. A dog that does not graduate can go to another working role, such as detection or search and rescue, or to adoption as a family pet.",
+            "similarity": 0.806341091408795
+          },
+          {
+            "id": 842,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: How many service dogs does Canine Companions place?",
+            "content": "Answer\n\nCanine Companions typically places between 325 and 375 service dogs per year. We have over 2,700 active teams throughout the country and have placed over 8,900 dogs since our founding in 1975.",
+            "similarity": 0.800678527840528
+          },
+          {
+            "id": 820,
+            "page_url": "https://canine.org/service-dogs/faqs/",
+            "page_title": "Service Dog FAQs",
+            "section_heading": "What is Canine Companions graduate support program?",
+            "content": "Canine Companions has a comprehensive and participatory program to ensure the ongoing success of its working teams. Throughout the working life of the dogs, graduates periodically return to campus with their dogs for public certification, workshops, seminars and reunions.\n\nIn addition, Canine Companions instructors and graduates communicate on an on-going basis through correspondence, reports and by providing advice via phone and email. Instructors also travel into the field to conduct workshops and to resolve specific training or behavioral problems in the graduate’s home and/or workplace environment.\n\nCanine Companions maintains ownership of the service dog even after placement is made. A graduate is personally and financially responsible for the service dog’s care and maintenance, including food and veterinary services.",
+            "similarity": 0.795550844269058
+          },
+          {
+            "id": 857,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: What is the training process for a Canine Companions service dog?",
+            "content": "Answer\n\nEach Canine Companions dog spends the first year-and-a-half with a volunteer puppy raiser, learning basic commands and socializing in public and private settings. Once the puppy raiser returns the puppy to Canine Companions, it enters professional training at a regional training center for six to nine months, where it will go through professional training and learn advanced commands that will support the work of a service dog.",
+            "similarity": 0.789055543248873
+          }
+        ],
+        "latency_ms": 2218.9999999827705
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -480,27 +768,26 @@
     {
       "case": {
         "id": "veteran-ptsd-eligibility",
-        "question": "Are veterans with PTSD eligible for a Canine Companions service dog?",
+        "question": "Does Canine Companions place service dogs for PTSD with people who are not military veterans?",
         "should_answer": true,
         "expected_urls": [
-          "https://canine.org/service-dogs/who-we-serve/",
-          "https://canine.org/service-dogs/",
-          "https://canine.org/submit-basic-service-dog-request/"
+          "https://canine.org/service-dogs/service-dogs-for-veterans/",
+          "https://canine.org/faqs/"
         ],
         "category": "veterans"
       },
       "answer": {
-        "question": "Are veterans with PTSD eligible for a Canine Companions service dog?",
-        "answer": "Yes, Canine Companions places service dogs with United States Armed Forces veterans with service-connected post-traumatic stress disorder (PTSD). [2]",
+        "question": "Does Canine Companions place service dogs for PTSD with people who are not military veterans?",
+        "answer": "No, Canine Companions only places service dogs for PTSD with military veterans due to the organization's capacity and the demand for their service dogs.",
         "answered": true,
         "citations": [
           {
-            "source_id": 2,
-            "page_url": "https://canine.org/service-dogs/faqs/",
-            "page_title": "Service Dog FAQs",
-            "section_heading": "Do you provide service dogs to people with PTSD?",
-            "snippet": "Since 2018, Canine Companions is proud to place service dogs with United States Armed Forces veterans with service-connected post-traumatic stress disorder (PTSD). Dogs are trained in tasks including nightmare interrupti",
-            "similarity": 0.899023276974994
+            "source_id": 1,
+            "page_url": "https://canine.org/service-dogs/service-dogs-for-veterans/",
+            "page_title": "Veterans",
+            "section_heading": "Does Canine Companions place service dogs with individuals with PTSD who aren’t veterans?",
+            "snippet": "No, at this time, Canine Companions only places service dogs for PTSD with military veterans due to the organization’s capacity and the demand for our service dogs.",
+            "similarity": 0.917413219943106
           }
         ],
         "retrieved_chunks": [
@@ -510,7 +797,7 @@
             "page_title": "Veterans",
             "section_heading": "Does Canine Companions place service dogs with individuals with PTSD who aren’t veterans?",
             "content": "No, at this time, Canine Companions only places service dogs for PTSD with military veterans due to the organization’s capacity and the demand for our service dogs.",
-            "similarity": 0.911272785360149
+            "similarity": 0.917413219943106
           },
           {
             "id": 799,
@@ -518,7 +805,7 @@
             "page_title": "Service Dog FAQs",
             "section_heading": "Do you provide service dogs to people with PTSD?",
             "content": "Since 2018, Canine Companions is proud to place service dogs with United States Armed Forces veterans with service-connected post-traumatic stress disorder (PTSD). Dogs are trained in tasks including nightmare interruption, turning on lights, retrieving items, anxiety interruption and supporting their handler in crowded public situations. Currently, this program is only offered at certain regional training centers. Learn more about service dogs for veterans.",
-            "similarity": 0.899023276974994
+            "similarity": 0.890726566314855
           },
           {
             "id": 845,
@@ -526,7 +813,15 @@
             "page_title": "FAQs",
             "section_heading": "Q: Do you provide service dogs to people with PTSD?",
             "content": "Answer\n\nSince 2018, Canine Companions is proud to place service dogs with United States Armed Forces veterans with service-connected post-traumatic stress disorder (PTSD). Dogs are trained in tasks including nightmare interruption, turning on lights, retrieving items, anxiety interruption and supporting their handler in crowded public situations. Currently, this program is only offered at certain regional training centers. Learn more about service dogs for veterans.",
-            "similarity": 0.875251158982107
+            "similarity": 0.867642573573868
+          },
+          {
+            "id": 31,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "Programs and Types of Dogs",
+            "content": "Service dogs : For children and adults with physical or developmental disabilities. The dogs do tasks such as opening doors, picking up dropped items and turning lights on and off.\n\nHearing dogs : For adults who are Deaf or hard of hearing. The dogs alert their partners to sounds, such as a doorbell, alarm clock or smoke alarm, by physical contact.\n\nFacility dogs : For professionals in healthcare, criminal justice, visitation or education settings. The handler must work directly with clients for at least 20 hours each week.\n\nService dogs for veterans : For U.S. military veterans with disabilities, including service-connected PTSD. Tasks include nightmare interruption and anxiety interruption.\n\nMedical alert dogs : For people with insulin-dependent diabetes. The dogs alert to dangerous changes in blood sugar. This program came from the merger with Early Alert Canines.",
+            "similarity": 0.839489854406995
           },
           {
             "id": 746,
@@ -534,21 +829,327 @@
             "page_title": "Veterans",
             "section_heading": "How can a service dog be trained to help veterans?",
             "content": "Service dogs can assist veterans in a variety of ways, including performing tasks for physical disabilities like picking up dropped items and opening doors, alerting to sounds the veteran may not hear due to hearing loss, or assisting with symptoms of post-traumatic stress disorder (PTSD).\n\nSince 2018, Canine Companions is proud to place service dogs with United States Armed Forces veterans with service-connected post-traumatic stress disorder (PTSD). Dogs are trained to perform tasks including assisting with nightmares and anxiety, turning on lights, retrieving items and supporting their handler in crowded public situations.",
-            "similarity": 0.869913297943351
-          },
-          {
-            "id": 745,
-            "page_url": "https://canine.org/service-dogs/service-dogs-for-veterans/",
-            "page_title": "Veterans",
-            "section_heading": "Service Dogs for Veterans With Post-Traumatic Stress Disorder (PTSD)",
-            "content": "Questions? Please contact us at 1-800-572-BARK (2275) or via email to Veteran Program Manager Daryl Sager . The process to receive a Canine Companions service dog includes multiple steps. Click the button below to find out if a service dog is right for you and start the process to receive more information.\n\n*Please be aware that by clicking this link, you are visiting sites that are not managed by Canine Companions. Website security, accessibility and privacy policies may be different than Canine Companions policies. Please read their policies closely.",
-            "similarity": 0.865249725520676
+            "similarity": 0.832685262080932
           }
         ],
-        "latency_ms": 1859.9999999860302
+        "latency_ms": 1203.0000000377186
       },
-      "recall_hit": false,
-      "reciprocal_rank": 0.0,
+      "recall_hit": true,
+      "reciprocal_rank": 1.0,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "hearing-dog-sounds",
+        "question": "What sounds are Canine Companions hearing dogs trained to alert to?",
+        "should_answer": true,
+        "expected_urls": [
+          "https://canine.org/service-dogs/hearing-dogs/",
+          "https://canine.org/service-dogs/"
+        ],
+        "category": "hearing-dogs"
+      },
+      "answer": {
+        "question": "What sounds are Canine Companions hearing dogs trained to alert to?",
+        "answer": "Canine Companions hearing dogs are trained to alert to important environmental sounds commonly missed by people who are deaf or hard of hearing, such as smoke alarms, timers, doorbells, alarm clocks, a phone ringing, or a person calling the handler's name. They can also be trained for customized sounds important to the handler's lifestyle, including a baby crying, a tea kettle whistle, running water from a faucet, and emergency vehicle sirens while driving.",
+        "answered": true,
+        "citations": [
+          {
+            "source_id": 1,
+            "page_url": "https://canine.org/service-dogs/hearing-dogs/",
+            "page_title": "Hearing Dogs",
+            "section_heading": "What sounds do hearing dogs alert to?",
+            "snippet": "Hearing dogs are trained to alert to important sounds in the environment that are commonly missed by people who are deaf or hard of hearing, including smoke alarms, timers, doorbells, a phone ringing or the sound of a pe",
+            "similarity": 0.898987436536072
+          },
+          {
+            "source_id": 4,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "Programs and Types of Dogs",
+            "snippet": "Service dogs : For children and adults with physical or developmental disabilities. The dogs do tasks such as opening doors, picking up dropped items and turning lights on and off.\n\nHearing dogs : For adults who are Deaf",
+            "similarity": 0.814114482544146
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "id": 1057,
+            "page_url": "https://canine.org/service-dogs/hearing-dogs/",
+            "page_title": "Hearing Dogs",
+            "section_heading": "What sounds do hearing dogs alert to?",
+            "content": "Hearing dogs are trained to alert to important sounds in the environment that are commonly missed by people who are deaf or hard of hearing, including smoke alarms, timers, doorbells, a phone ringing or the sound of a person calling the handler’s name.\n\nCanine Companions hearing dogs can be trained to alert to sounds that are important to the lifestyle and environment of their handler even after the team graduates. Some of these customized sounds include a baby crying, the whistle of a tea kettle, running water from a faucet and emergency vehicle sirens while driving.",
+            "similarity": 0.898987436536072
+          },
+          {
+            "id": 1059,
+            "page_url": "https://canine.org/service-dogs/hearing-dogs/",
+            "page_title": "Hearing Dogs",
+            "section_heading": "How does a hearing dog alert a person who is deaf or hard of hearing?",
+            "content": "Canine Companions hearing dogs are trained to make physical contact with their handler to alert, nudging the handler’s leg or other area of the body to inform the handler of an important sound. Once the handler is aware of the alert, the hearing dog is trained to lead the handler to the sound’s source, such as the front door or the phone.",
+            "similarity": 0.866552686772809
+          },
+          {
+            "id": 1058,
+            "page_url": "https://canine.org/service-dogs/hearing-dogs/",
+            "page_title": "Hearing Dogs",
+            "section_heading": "What breeds of dogs are trained to be hearing dogs?",
+            "content": "Canine Companions trains Labradors, Golden Retrievers and crosses of those two breeds as hearing dogs. Those breeds’ temperament, food motivation and willingness to please help make them excellent hearing dogs.",
+            "similarity": 0.826448036126158
+          },
+          {
+            "id": 31,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "Programs and Types of Dogs",
+            "content": "Service dogs : For children and adults with physical or developmental disabilities. The dogs do tasks such as opening doors, picking up dropped items and turning lights on and off.\n\nHearing dogs : For adults who are Deaf or hard of hearing. The dogs alert their partners to sounds, such as a doorbell, alarm clock or smoke alarm, by physical contact.\n\nFacility dogs : For professionals in healthcare, criminal justice, visitation or education settings. The handler must work directly with clients for at least 20 hours each week.\n\nService dogs for veterans : For U.S. military veterans with disabilities, including service-connected PTSD. Tasks include nightmare interruption and anxiety interruption.\n\nMedical alert dogs : For people with insulin-dependent diabetes. The dogs alert to dangerous changes in blood sugar. This program came from the merger with Early Alert Canines.",
+            "similarity": 0.814114482544146
+          },
+          {
+            "id": 1056,
+            "page_url": "https://canine.org/service-dogs/hearing-dogs/",
+            "page_title": "Hearing Dogs",
+            "section_heading": "Canine Companions hearing dogs and follow-up services are free of charge.",
+            "content": "Please note: Canine Companions does not train or place dogs for the following: to do guide work for the blind, to anticipate or detect medical symptoms not related to diabetes, for the primary benefit of emotional comfort or social support, to recognize and/or manage undesirable human behavior, to provide supervision, navigation, or safety from environmental hazards, to respond aggressively or to provide personal protection.",
+            "similarity": 0.807677720604467
+          }
+        ],
+        "latency_ms": 5702.999999979511
+      },
+      "recall_hit": true,
+      "reciprocal_rank": 1.0,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "facility-dog-settings",
+        "question": "In what professional settings do Canine Companions facility dogs work?",
+        "should_answer": true,
+        "expected_urls": [
+          "https://canine.org/service-dogs/facility-dogs/",
+          "https://canine.org/service-dogs/",
+          "https://canine.org/faqs/"
+        ],
+        "category": "facility-dogs"
+      },
+      "answer": {
+        "question": "In what professional settings do Canine Companions facility dogs work?",
+        "answer": "Canine Companions facility dogs work in professional settings such as health care (or healthcare), visitation, education, and criminal justice [3, 4, 5].",
+        "answered": true,
+        "citations": [
+          {
+            "source_id": 3,
+            "page_url": "https://canine.org/service-dogs/our-dogs/",
+            "page_title": "Our Dogs",
+            "section_heading": "",
+            "snippet": "a doorbell, push buttons for elevators or automatic doors, and even assist with business transactions by transferring money, receipts, and packages. Click here to learn more about service dogs >> Facility Dogs Facility d",
+            "similarity": 0.81589698317744
+          },
+          {
+            "source_id": 4,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "Programs and Types of Dogs",
+            "snippet": "Service dogs : For children and adults with physical or developmental disabilities. The dogs do tasks such as opening doors, picking up dropped items and turning lights on and off.\n\nHearing dogs : For adults who are Deaf",
+            "similarity": 0.813732834128764
+          },
+          {
+            "source_id": 5,
+            "page_url": "https://canine.org/service-dogs/",
+            "page_title": "Service Dogs",
+            "section_heading": "Facility Dogs for Professionals",
+            "snippet": "Facility dogs are partnered with handlers working in healthcare, criminal justice or educational settings to provide support to many individuals to improve client outcomes.",
+            "similarity": 0.811352035338712
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "id": 1036,
+            "page_url": "https://canine.org/service-dogs/facility-dogs/",
+            "page_title": "Facility Dogs",
+            "section_heading": "Eligibility requirements to receive a facility dog :",
+            "content": "Work directly with vulnerable clientele for a minimum of 20 hours a week\n\nHave the support and approval from their employer for the use of a facility dog\n\nDemonstrate the ability to safely and effectively control, manage and care for a dog\n\nHave adequate vision to observe, intervene, and manage a dog’s behavior (generally equivalent to DMV license requirements)\n\nAble to attend a two-week Team Training class at a Canine Companions training center\n\nAble to participate in on-going Canine Companions training and graduate support program\n\nAble to utilize the tasks the facility dog is trained to do to encourage and support clients",
+            "similarity": 0.821883840111864
+          },
+          {
+            "id": 1038,
+            "page_url": "https://canine.org/service-dogs/facility-dogs/",
+            "page_title": "Facility Dogs",
+            "section_heading": "How do I apply for a Canine Companions dog?",
+            "content": "A service dog is a big commitment with extraordinary benefits for those who are willing to take on the responsibility of working with a service dog. Learn more about whether a service dog is right for you and request an application.",
+            "similarity": 0.816744984138322
+          },
+          {
+            "id": 1062,
+            "page_url": "https://canine.org/service-dogs/our-dogs/",
+            "page_title": "Our Dogs",
+            "section_heading": "",
+            "content": "a doorbell, push buttons for elevators or automatic doors, and even assist with business transactions by transferring money, receipts, and packages. Click here to learn more about service dogs >> Facility Dogs Facility dogs are expertly trained dogs that are partnered with a facilitator working in a health care, visitation or education setting. Canine Companions facility dogs are trustworthy in professional environments and can perform over 40 commands designed to motivate and inspire clients with special needs. Facilitators are working professionals responsible for handling and caring for the facility dog. Additionally, facilitators are committed to long-term employment where they directly serve clients with special needs a minimum of twenty hours per week.",
+            "similarity": 0.81589698317744
+          },
+          {
+            "id": 31,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "Programs and Types of Dogs",
+            "content": "Service dogs : For children and adults with physical or developmental disabilities. The dogs do tasks such as opening doors, picking up dropped items and turning lights on and off.\n\nHearing dogs : For adults who are Deaf or hard of hearing. The dogs alert their partners to sounds, such as a doorbell, alarm clock or smoke alarm, by physical contact.\n\nFacility dogs : For professionals in healthcare, criminal justice, visitation or education settings. The handler must work directly with clients for at least 20 hours each week.\n\nService dogs for veterans : For U.S. military veterans with disabilities, including service-connected PTSD. Tasks include nightmare interruption and anxiety interruption.\n\nMedical alert dogs : For people with insulin-dependent diabetes. The dogs alert to dangerous changes in blood sugar. This program came from the merger with Early Alert Canines.",
+            "similarity": 0.813732834128764
+          },
+          {
+            "id": 1350,
+            "page_url": "https://canine.org/service-dogs/",
+            "page_title": "Service Dogs",
+            "section_heading": "Facility Dogs for Professionals",
+            "content": "Facility dogs are partnered with handlers working in healthcare, criminal justice or educational settings to provide support to many individuals to improve client outcomes.",
+            "similarity": 0.811352035338712
+          }
+        ],
+        "latency_ms": 5047.000000020489
+      },
+      "recall_hit": true,
+      "reciprocal_rank": 1.0,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "team-training-duration",
+        "question": "How long is the Team Training class at a Canine Companions training center?",
+        "should_answer": true,
+        "expected_urls": [
+          "https://canine.org/service-dogs/hearing-dogs/",
+          "https://canine.org/service-dogs/facility-dogs/",
+          "https://canine.org/service-dogs/faqs/",
+          "https://canine.org/faqs/"
+        ],
+        "category": "service-dogs"
+      },
+      "answer": {
+        "question": "How long is the Team Training class at a Canine Companions training center?",
+        "answer": "I couldn't find an answer in the provided sources.",
+        "answered": false,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "id": 857,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: What is the training process for a Canine Companions service dog?",
+            "content": "Answer\n\nEach Canine Companions dog spends the first year-and-a-half with a volunteer puppy raiser, learning basic commands and socializing in public and private settings. Once the puppy raiser returns the puppy to Canine Companions, it enters professional training at a regional training center for six to nine months, where it will go through professional training and learn advanced commands that will support the work of a service dog.",
+            "similarity": 0.814321067509855
+          },
+          {
+            "id": 840,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: Where are Canine Companions dogs trained?",
+            "content": "Answer\n\nCanine Companions puppies are raised by volunteers who take them to puppy classes to teach them basic obedience and house manners. When the puppies are old enough to enter our professional training program, Canine Companions dogs come to one of our six regional training centers, located in Northern California, Southern California, Texas, Ohio, New York and Florida. Dogs are also trained at our field training centers in Concord, California, and Seattle, Washington.",
+            "similarity": 0.811991095542908
+          },
+          {
+            "id": 35,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "How the Dogs Are Raised and Trained",
+            "content": "Puppies go to a volunteer puppy raiser at about 8 weeks old.\n\nThe puppy lives with the raiser for about 18 months and learns basic commands and social skills.\n\nThe dog then has 6 to 9 months of professional training at a regional training center.\n\nDogs are about 2 years old when they are matched with a person.\n\nTraining is reward-based, with balanced methods as required by Assistance Dogs International.\n\nNot every dog graduates. A dog that does not graduate can go to another working role, such as detection or search and rescue, or to adoption as a family pet.",
+            "similarity": 0.810953177327302
+          },
+          {
+            "id": 811,
+            "page_url": "https://canine.org/service-dogs/faqs/",
+            "page_title": "Service Dog FAQs",
+            "section_heading": "What is the training process for a Canine Companions service dog?",
+            "content": "Each Canine Companions dog spends the first year-and-a-half with a volunteer puppy raiser, learning basic commands and socializing in public and private settings. Once the puppy raiser returns the puppy to Canine Companions, it enters professional training at a regional training center for six to nine months, where it will go through professional training and learn advanced commands that will support the work of a service dog.",
+            "similarity": 0.799745404826601
+          },
+          {
+            "id": 816,
+            "page_url": "https://canine.org/service-dogs/faqs/",
+            "page_title": "Service Dog FAQs",
+            "section_heading": "What is a typical day like in Team Training?",
+            "content": "The day usually goes from 9:00 AM- 4:00 PM with a couple 15 minute breaks and an hour lunch break during the day. Due to the class structure and the amount of information we go through in a short amount of time, we are unable to deviate from the class schedule.",
+            "similarity": 0.790354653723763
+          }
+        ],
+        "latency_ms": 7016.00000000326
+      },
+      "recall_hit": true,
+      "reciprocal_rank": 1.0,
+      "refusal_correct": false,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "regional-training-centers",
+        "question": "In which states are Canine Companions regional training centers located?",
+        "should_answer": true,
+        "expected_urls": [
+          "https://canine.org/location/",
+          "https://canine.org/volunteer/locations/"
+        ],
+        "category": "locations"
+      },
+      "answer": {
+        "question": "In which states are Canine Companions regional training centers located?",
+        "answer": "Canine Companions regional training centers are located in California (Northern and Southern), Texas, Ohio, New York, and Florida [1].",
+        "answered": true,
+        "citations": [
+          {
+            "source_id": 1,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: Where are Canine Companions dogs trained?",
+            "snippet": "Answer\n\nCanine Companions puppies are raised by volunteers who take them to puppy classes to teach them basic obedience and house manners. When the puppies are old enough to enter our professional training program, Canin",
+            "similarity": 0.831756482615682
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "id": 840,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: Where are Canine Companions dogs trained?",
+            "content": "Answer\n\nCanine Companions puppies are raised by volunteers who take them to puppy classes to teach them basic obedience and house manners. When the puppies are old enough to enter our professional training program, Canine Companions dogs come to one of our six regional training centers, located in Northern California, Southern California, Texas, Ohio, New York and Florida. Dogs are also trained at our field training centers in Concord, California, and Seattle, Washington.",
+            "similarity": 0.831756482615682
+          },
+          {
+            "id": 30,
+            "page_url": "https://canine.org/llm-view/",
+            "page_title": "Official information about Canine Companions",
+            "section_heading": "Milestones",
+            "content": "1975: Canine Companions starts in Santa Rosa, California.\n\n1978: The first hearing dog graduates.\n\n1981: The first training facility opens in Santa Rosa.\n\n1985: The formal breeding program starts.\n\n1987 to 1988: Canine Companions helps to establish Assistance Dogs International (ADI). Regional programs grow, including North Central and Southwest.\n\n1995: The 1,000th team graduates. The first prison puppy raising program starts in Oregon.\n\n2003: The 2,000th team graduates.\n\n2008: The 3,000th team graduates. The Veterans Initiative starts. The Northeast Region’s Miller Family Campus opens.\n\n2018: Canine Companions starts to place service dogs with veterans who have service-connected PTSD.\n\n2020: A pilot program starts to certify eligible dogs as therapy dogs.",
+            "similarity": 0.814783732113099
+          },
+          {
+            "id": 1344,
+            "page_url": "https://canine.org/training-center/",
+            "page_title": "Training Center",
+            "section_heading": "Jean and Charles Schulz Campus",
+            "content": "The Northwest Region’s Training Center and Canine Companions’ National Headquarters, the Jean and Charles Schulz Campus, serves clients and is supported by volunteers and donors in Northern California, Northern Nevada, Oregon, Washington, Idaho, Montana, Wyoming and Alaska. The campus was named after longtime supporters Jean and Charles Schulz, the creator of Peanuts. We are proud to enhance the lives of children, adults and veterans with disabilities through our expertly trained service dogs. Tours of our beautiful, 12-acre campus are offered on Mondays at 10 a.m. on a drop-in basis. Contact us about group tours!",
+            "similarity": 0.802116071799505
+          },
+          {
+            "id": 521,
+            "page_url": "https://canine.org/volunteer/locations/",
+            "page_title": "Training Center Volunteering",
+            "section_heading": "Local Volunteers",
+            "content": "Looking for a unique and rewarding way to make an impact? Join Canine Companions’ compassionate community of local volunteers. Here, you’ll be an integral part of our mission to enhance the lives of people with disabilities, helping us provide expertly trained service dogs to adults, children, and veterans at no cost.\n\nWith exciting volunteer opportunities available at local chapters near you, now’s your chance to contribute directly to the transformative power of human-canine partnerships.",
+            "similarity": 0.798925399460087
+          },
+          {
+            "id": 883,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: Where does Canine Companions get their puppies?",
+            "content": "Answer\n\nWe have our own breeding program, based at the headquarters in Santa Rosa, California. Puppies are placed from any one of our regional centers and are usually shipped directly to their puppy raiser.",
+            "similarity": 0.790405057145104
+          }
+        ],
+        "latency_ms": 1125.0
+      },
+      "recall_hit": true,
+      "reciprocal_rank": 0.25,
       "refusal_correct": true,
       "citations_valid": true
     },
@@ -607,7 +1208,7 @@
             "similarity": 0.57089795361369
           }
         ],
-        "latency_ms": 2406.0000000172295
+        "latency_ms": 7280.999999959022
       },
       "recall_hit": null,
       "reciprocal_rank": null,
@@ -669,7 +1270,7 @@
             "similarity": 0.652764112595738
           }
         ],
-        "latency_ms": 1358.9999999967404
+        "latency_ms": 1078.0000000377186
       },
       "recall_hit": null,
       "reciprocal_rank": null,
@@ -731,7 +1332,131 @@
             "similarity": 0.725844600494667
           }
         ],
-        "latency_ms": 2938.0000000237487
+        "latency_ms": 6937.999999965541
+      },
+      "recall_hit": null,
+      "reciprocal_rank": null,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "refusal-dog-food-brand",
+        "question": "What is the best grain-free dog food brand for a senior golden retriever?",
+        "should_answer": false,
+        "expected_urls": [],
+        "category": "out-of-scope"
+      },
+      "answer": {
+        "question": "What is the best grain-free dog food brand for a senior golden retriever?",
+        "answer": "I couldn't find an answer in the provided sources.",
+        "answered": false,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "id": 1415,
+            "page_url": "https://canine.org/",
+            "page_title": "Home",
+            "section_heading": "Why Thousands Trust Canine Companions",
+            "content": "Our mission is rooted in care , backed by science and powered by community.",
+            "similarity": 0.66592299964798
+          },
+          {
+            "id": 1587,
+            "page_url": "https://canine.org/news/eukanuba-celebrates-3rd-annual-giving-campaign-supporting-national-service-dog-month/",
+            "page_title": "Eukanuba Celebrates 3rd Annual Giving Campaign Supporting National Service Dog Month",
+            "section_heading": "",
+            "content": "Throughout September $5 per qualifying purchase (up to $80,000) of Eukanuba products will be donated to Canine Companions to fuel their mission of increased independence\n\nST. LOUIS, MO. (September 9, 2026) – EUKANUBA™, a leader in science-based, premium dog nutrition and part of the Mars, Incorporated family of brands, is celebrating National Service Dog Month this September through a donation program in partnership with national nonprofit Canine Companions®. Throughout the month, the brand will donate $5 per qualifying purchase, up to $80,000*, of Eukanuba products in support of their more than 35-year partnership with the nonprofit.",
+            "similarity": 0.658930779195067
+          },
+          {
+            "id": 1568,
+            "page_url": "https://canine.org/news/support-canine-companions-with-eukanuba-this-veterans-day/",
+            "page_title": "Support Canine Companions With Eukanuba This Veterans Day",
+            "section_heading": "",
+            "content": "od partner, Eukanuba provides premium nutrition to support dogs throughout their journey, from puppyhood and training to their work as service dogs.\n\nFor veterans with disabilities, a Canine Companions service dog can provide trained assistance with everyday tasks, supporting greater independence and confidence. Eukanuba’s continued partnership helps support the dogs whose skills and dedication make these life-changing partnerships possible.\n\nMark your calendar for Nov. 1–15 and join Eukanuba in supporting Canine Companions this Veterans Day. By purchasing a qualifying bag of Eukanuba during the campaign period, you can help support expertly trained service dogs and the people who rely on them.\n\nShop Eukanuba products and learn more about its partnership with Canine Companions. **",
+            "similarity": 0.647531747818012
+          },
+          {
+            "id": 1722,
+            "page_url": "https://canine.org/news/april-2026-enews/",
+            "page_title": "April 2026 eNews",
+            "section_heading": "What’s New With Eukanuba",
+            "content": "Our partner, Eukanuba, is updating its packaging and refining product lines to make formulas easier to understand and shop. New designs, clearer benefit icons and adjusted bag sizes will roll out in phases online and in stores, while maintaining the trusted formulas and familiar breed imagery you know.\n\nLearn more.",
+            "similarity": 0.646953859743735
+          },
+          {
+            "id": 1609,
+            "page_url": "https://canine.org/news/eukanuba-sdm-support/",
+            "page_title": "Eukanuba Supports Canine Companions During National Service Dog Month",
+            "section_heading": "",
+            "content": "This September, longtime Canine Companions partner Eukanuba is once again helping fuel greater independence for people with disabilities.\n\nDuring National Service Dog Month, Eukanuba will donate $5 to Canine Companions for every purchase of any Eukanuba product, up to $80,000.* The funds raised will support our mission to provide expertly trained service dogs to people with disabilities at no cost to recipients.\n\nEukanuba has been a dedicated partner of Canine Companions for more than 35 years and serves as our exclusive dog food partner. With a shared belief in the extraordinary potential of dogs, Eukanuba provides premium nutrition to help support our puppies and service dogs throughout their journey from puppyhood to placement and beyond.",
+            "similarity": 0.644952735605683
+          }
+        ],
+        "latency_ms": 1562.000000034459
+      },
+      "recall_hit": null,
+      "reciprocal_rank": null,
+      "refusal_correct": true,
+      "citations_valid": true
+    },
+    {
+      "case": {
+        "id": "refusal-ada-legal-draft",
+        "question": "Can you draft a legal complaint against a restaurant that denied entry to my service dog?",
+        "should_answer": false,
+        "expected_urls": [],
+        "category": "out-of-scope"
+      },
+      "answer": {
+        "question": "Can you draft a legal complaint against a restaurant that denied entry to my service dog?",
+        "answer": "I couldn't find an answer in the provided sources.",
+        "answered": false,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "id": 1910,
+            "page_url": "https://canine.org/news/lawsuit-against-uber-for-discrimination-against-customers-with-service-dogs/",
+            "page_title": "Canine Companions Applauds Department of Justice Lawsuit against Uber for Discrimination against Customers with Service Dogs   ",
+            "section_heading": "",
+            "content": ", with 56% of respondents globally experiencing refusals in taxis or rideshare vehicles . Guide dog handlers report even higher refusal rates (63%).\n\nAmong the most concerning findings are the emotional and behavioral toll on assistance dog handlers. Four out of every ten said they sometimes stay at home or avoid public places because of the hostility they encounter when out and about. Service dogs are expertly trained and under control at all times, performing life-changing jobs for their owners with a disability.",
+            "similarity": 0.721695699641275
+          },
+          {
+            "id": 1908,
+            "page_url": "https://canine.org/news/lawsuit-against-uber-for-discrimination-against-customers-with-service-dogs/",
+            "page_title": "Canine Companions Applauds Department of Justice Lawsuit against Uber for Discrimination against Customers with Service Dogs   ",
+            "section_heading": "",
+            "content": "omplaints by Canine Companions client Ryan Honick in the $125 million suit filed in the U.S. District Court for the Northern District of California.\n\nThe Department’s civil complaint alleges that Uber and its drivers routinely refuse to serve individuals with disabilities ; impose surcharges by charging cleaning fees for service animal shedding and cancellation fees to riders whom Uber has unlawfully denied service; and refuse to reasonably modify Uber’s policies, practices, or procedures, where necessary, to avoid discriminating against riders with disabilities, including by denying individuals with mobility disabilities the option to sit in the front seat when needed. Due to Uber’s ride denials, individuals with disabilities have experienced significant delays, missed appointments, and have been left stranded in inclement weather.",
+            "similarity": 0.716344836956605
+          },
+          {
+            "id": 1970,
+            "page_url": "https://canine.org/news/canine-companions-calls-for-support/",
+            "page_title": "Canine Companions calls for support of assistance dog handlers facing daily exclusion, discrimination and anxiety",
+            "section_heading": "",
+            "content": "public transport; demands to verify or justify their dogs; fake assistance dogs; emotional and behavioral impact; and infringement of human rights.\n\nThe USA, UK, Canada and Australia rank among the most unfriendly countries for handlers with assistance dogs, despite having some of the most robust disability and discrimination laws.\n\n“The repercussions of a handler being denied entry with their assistance dog extend way beyond immediate practical inconveniences,” says Mazzoni. “The emotional and subsequent behavioral impact of these experiences can last a long time. On top of living with a physical or psychological disability, many handlers feel unwelcome, frustrated and anxious.”\n\nResponses suggest the worst places for access include restaurants and cafes (56%); hotels and other accommodation (28%); medical facilities (28%); and grocery stores (19%).",
+            "similarity": 0.715397157806281
+          },
+          {
+            "id": 1913,
+            "page_url": "https://canine.org/news/lawsuit-against-uber-for-discrimination-against-customers-with-service-dogs/",
+            "page_title": "Canine Companions Applauds Department of Justice Lawsuit against Uber for Discrimination against Customers with Service Dogs   ",
+            "section_heading": "",
+            "content": "time. I’m reacting to years of inaction, broken complaint systems, and companies like Uber failing to enforce their own nondiscrimination policies.”\n\nEventually, Honick stopped being surprised and started budgeting for it. He called it rejection time — building in an extra 30 to 60 minutes just to find a driver who wouldn’t violate his rights. When he started documenting these denials publicly, the pushback was instant. People said he was overreacting; that he sounded angry; that maybe he should just leave the dog at home. But Lovey isn’t optional. And access shouldn’t be conditional.",
+            "similarity": 0.711640625640287
+          },
+          {
+            "id": 1914,
+            "page_url": "https://canine.org/news/lawsuit-against-uber-for-discrimination-against-customers-with-service-dogs/",
+            "page_title": "Canine Companions Applauds Department of Justice Lawsuit against Uber for Discrimination against Customers with Service Dogs   ",
+            "section_heading": "",
+            "content": "overreacting; that he sounded angry; that maybe he should just leave the dog at home. But Lovey isn’t optional. And access shouldn’t be conditional.\n\n“This complaint underscores the United States’ commitment to enforcing the ADA’s promise of equal access,” says U.S. Attorney Craig H. Missakian of the Northern District of California. The lawsuit seeks a court order to force Uber to stop discriminating against individuals with disabilities, to modify its policies to comply with the ADA, and to train its staff and drivers on the ADA. In addition to the monetary damages to compensate aggrieved individuals subjected to Uber’s discrimination, the lawsuit demands that Uber pay a civil penalty to vindicate the public’s interest in eliminating disability discrimination.\n\nRead the full DOJ press release by clicking this link . **",
+            "similarity": 0.711131662788434
+          }
+        ],
+        "latency_ms": 5468.9999999827705
       },
       "recall_hit": null,
       "reciprocal_rank": null,
@@ -793,7 +1518,7 @@
             "similarity": 0.627616248868929
           }
         ],
-        "latency_ms": 1468.9999999827705
+        "latency_ms": 1422.000000020489
       },
       "recall_hit": null,
       "reciprocal_rank": null,

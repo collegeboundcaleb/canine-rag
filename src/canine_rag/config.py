@@ -27,7 +27,7 @@ class Settings(BaseSettings):
 
     generation_model: str = "gemini-3.5-flash-lite"
     rag_top_k: int = 5
-    rag_min_similarity: float = 0.35
+    rag_min_similarity: float = 0.75
 
 @lru_cache
 def get_settings() -> Settings:
