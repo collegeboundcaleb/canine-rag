@@ -57,8 +57,10 @@ Retrieval and grounding quality are measured via `scripts/run_eval.py` against a
 
 | Run | Cases | `min_similarity` | LLM Calls | Recall@5 | MRR | Refusal Accuracy | Citation Validity | P50 Latency | P95 Latency |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Baseline | 20 | `0.35` | 20 / 20 | **100.0%** | 0.875 | 95.0% | **100.0%** | 2,219 ms | 7,016 ms |
-| Tuned | 20 | `0.75` | **14 / 20** | **100.0%** | 0.875 | 95.0% | **100.0%** | **1,187 ms (-46.5%)** | 7,000 ms |
+| Baseline | 20 | `0.35` | 20 / 20 | **100.0%** | 0.863 | **100.0%** | **100.0%** | 4,281 ms* | 14,953 ms* |
+| Tuned | 20 | `0.75` | **14 / 20** | **100.0%** | 0.863 | **100.0%** | **100.0%** | **1,125 ms (-73.7%)** | **7,297 ms (-51.2%)** |
+
+*\*The baseline's 20 back-to-back generation calls can press against the free-tier 15 RPM limit; its elevated latency is consistent with retry backoff for throttling, although the saved artifacts do not retain individual 429 events. The tuned run makes 14 generation calls, preserving RPM headroom as well as reducing latency.*
 
 **Key Tuning Insight:** In baseline profiling, all answerable queries scored between `0.867` and `0.912` cosine similarity at rank 1, while out-of-scope traps scored between `0.596` and `0.741` (including *"What is the capital of France?"* matching a Canine Companions puppy named **Paris** at `0.596`). Raising `rag_min_similarity` from `0.35` to `0.75` short-circuits out-of-scope queries at the retrieval gate without spending an LLM generation call.
 

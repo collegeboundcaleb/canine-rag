@@ -11,11 +11,11 @@
     "answerable_cases": 14,
     "unanswerable_cases": 6,
     "recall_at_k": 1.0,
-    "mrr": 0.875,
-    "refusal_accuracy": 0.95,
+    "mrr": 0.8630952380952381,
+    "refusal_accuracy": 1.0,
     "citation_validity_rate": 1.0,
-    "p50_latency_ms": 2218.9999999827705,
-    "p95_latency_ms": 7016.00000000326
+    "p50_latency_ms": 4281.0000000172295,
+    "p95_latency_ms": 14952.99999997951
   },
   "results": [
     {
@@ -33,7 +33,7 @@
       },
       "answer": {
         "question": "How do I sign up to become a volunteer puppy raiser?",
-        "answer": "To sign up to become a volunteer puppy raiser, you need to complete and submit an application [1, 2, 3]. Once your application is reviewed and approved, all applicants must also participate in an interview and volunteer orientation [1, 2, 3].",
+        "answer": "To sign up to become a volunteer puppy raiser, you need to complete and submit an application. Once your application is reviewed and approved, all applicants must also participate in an interview and volunteer orientation.",
         "answered": true,
         "citations": [
           {
@@ -103,7 +103,7 @@
             "similarity": 0.865195601521159
           }
         ],
-        "latency_ms": 5078.000000037719
+        "latency_ms": 6266.00000000326
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -124,7 +124,7 @@
       },
       "answer": {
         "question": "What breeds of dogs do Canine Companions puppy raisers raise?",
-        "answer": "All dogs in the program raised by puppy raisers are Labrador Retrievers, Golden Retrievers, or crosses of the two [1].",
+        "answer": "All dogs in the program raised by puppy raisers are Labrador Retrievers, Golden Retrievers, or crosses of the two.",
         "answered": true,
         "citations": [
           {
@@ -134,6 +134,14 @@
             "section_heading": "Q: What breeds of dog does Canine Companions use?",
             "snippet": "Answer\n\nAll dogs in the program are Labrador Retrievers, Golden Retrievers or crosses of the two. All volunteer puppy raisers need to be flexible regarding gender, breed and color to assure that every puppy finds a home ",
             "similarity": 0.880911543939801
+          },
+          {
+            "source_id": 2,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: What breeds of dog does Canine Companions use?",
+            "snippet": "Answer\n\nAll dogs in the program are Labrador Retrievers, Golden Retrievers or crosses of the two. All volunteer puppy raisers need to be flexible regarding gender, breed and color to assure that every puppy finds a home ",
+            "similarity": 0.867808701832937
           }
         ],
         "retrieved_chunks": [
@@ -178,7 +186,7 @@
             "similarity": 0.844139073963873
           }
         ],
-        "latency_ms": 1405.9999999590218
+        "latency_ms": 1500.0
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -199,7 +207,7 @@
       },
       "answer": {
         "question": "How many other dogs can I have in my home and still be a puppy raiser?",
-        "answer": "Each household is limited to three other dogs, not including the Canine Companions puppy [1, 2, 3, 4, 5]. Additionally, all dogs in the home must be well-behaved, up to date on vaccines, and over one year of age [1, 2, 3, 4, 5].",
+        "answer": "Each household is limited to three dogs, not including the Canine Companions puppy [1, 2, 3, 4, 5]. All dogs in the home must also be well-behaved, up to date on vaccines, and over one year of age [1, 2, 3, 4, 5].",
         "answered": true,
         "citations": [
           {
@@ -285,7 +293,7 @@
             "similarity": 0.871354948186125
           }
         ],
-        "latency_ms": 3829.0000000270084
+        "latency_ms": 5858.99999999674
       },
       "recall_hit": true,
       "reciprocal_rank": 0.5,
@@ -368,7 +376,7 @@
             "similarity": 0.839276025338411
           }
         ],
-        "latency_ms": 1281.0000000172295
+        "latency_ms": 1250.0
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -388,11 +396,11 @@
       },
       "answer": {
         "question": "Are Canine Companions puppies allowed to visit public dog parks?",
-        "answer": "No, Canine Companions puppies are not allowed to visit public dog parks [2].",
+        "answer": "No, Canine Companions puppies are not allowed to visit public dog parks.",
         "answered": true,
         "citations": [
           {
-            "source_id": 2,
+            "source_id": 3,
             "page_url": "https://canine.org/volunteer/puppy-raiser-faqs/",
             "page_title": "Puppy Raiser FAQs",
             "section_heading": "Q: How much exercise do the puppies require?",
@@ -401,6 +409,14 @@
           }
         ],
         "retrieved_chunks": [
+          {
+            "id": 2570,
+            "page_url": "https://canine.org/news/poorly-trained-service-dogs-the-impact-on-trained-service-dog-teams/",
+            "page_title": "Poorly Trained Service Dogs – The Impact on Trained Service Dog Teams",
+            "section_heading": "",
+            "content": "Santa Rosa, California – The immense benefits of task-trained service dogs for people with disabilities are physical, emotional and psychosocial. However, in the past decade, the negative impact of poorly trained service dogs and pet dogs in public places has been rising, limiting service dog users’ ability to fully access those benefits.\n\nCanine Companions , the largest provider of service dogs in the U.S., supports public access for service dog users, as one of the organization’s strategic priorities. For years, clients have shared stories and experiences encountering untrained dogs in places where pets aren’t allowed, including altercations that have led to the early retirement of their service dogs.",
+            "similarity": 0.804018317455568
+          },
           {
             "id": 1022,
             "page_url": "https://canine.org/service-dogs/therapy-dogs/",
@@ -418,34 +434,26 @@
             "similarity": 0.803328860004592
           },
           {
+            "id": 2454,
+            "page_url": "https://canine.org/news/protecting-access-and-inclusion-for-service-dog-users/",
+            "page_title": "Protecting Access and Inclusion for Service Dog Users",
+            "section_heading": "",
+            "content": "SANTA ROSA, California – Instances of untrained dogs in places of public accommodation has long plagued people with disabilities who rely on task-trained service dogs for independence and access. In fact, 93% of service dog users report such encounters in places pet dogs aren’t permitted.*\n\nThese encounters lead to increased discrimination and safety risks. New corporate policies on untrained pets, like a recent policy change from Publix supermarkets † limiting store access to task trained service dogs, can make a difference. Canine Companions, the nonprofit organization that created the concept of service dogs in 1975, has placed over 7,600 service dogs and has teams working in every state. Safe, easy access to public places is critical to the organization and its clients.",
+            "similarity": 0.801434660000745
+          },
+          {
             "id": 776,
             "page_url": "https://canine.org/volunteer/become-a-puppy-raiser/",
             "page_title": "Puppy Raising",
             "section_heading": "Where do puppy raisers take the puppy in public?",
             "content": "Puppies must be exposed or “socialized” to activities of daily life. This can include accompanying the puppy raiser to the work place, shopping center or other public places. When in public, the puppies wear a cape identifying that they are being socialized for special purposes. However, we rely upon the goodwill of merchants and business owners, rather than the legal system, for gaining public access.",
             "similarity": 0.792834023077954
-          },
-          {
-            "id": 34,
-            "page_url": "https://canine.org/llm-view/",
-            "page_title": "Official information about Canine Companions",
-            "section_heading": "Canine Companions dogs are not trained for",
-            "content": "Guide work for people who are blind.\n\nSeizure alert or seizure response.\n\nMobility assistance, including balance work.\n\nSupervision, navigation or safety from environmental hazards.\n\nPersonal protection or aggressive response.\n\nCanine Companions does not place dogs only for emotional comfort or social support.",
-            "similarity": 0.792257241587928
-          },
-          {
-            "id": 1030,
-            "page_url": "https://canine.org/service-dogs/therapy-dogs/",
-            "page_title": "Therapy Dogs",
-            "section_heading": "Which dogs are eligible to participate in therapy dog work?",
-            "content": "Dogs that are eligible for the therapy dog program must be from Canine Companions.\n\nEligible types of dogs include:\n\nReleased dogs over 1 year of age\n\nRetired breeders\n\nRetired service and facility dogs\n\nActive male breeders at least 6 months post-placement, with additional approval from the breeding and veterinary departments.\n\nDue to health and safety concerns, active female breeders are not eligible to participate in this program. All dogs participating in the program must be approved by the veterinary and training departments as medically and temperamentally suitable for therapy dog work.\n\nHealth: Dogs in the therapy dog program are required to be:\n\nUp to date on five required vaccines (Rabies, Bordetella, Leptospirosis, DHPP/DH2PP/DA2PP and Canine Influenza)\n\nAt a healthy weight\n\nOn monthly preventatives\n\nReceiving annual veterinary exams",
-            "similarity": 0.790820074628656
           }
         ],
-        "latency_ms": 1827.999999979511
+        "latency_ms": 2031.0000000172295
       },
       "recall_hit": true,
-      "reciprocal_rank": 0.5,
+      "reciprocal_rank": 0.3333333333333333,
       "refusal_correct": true,
       "citations_valid": true
     },
@@ -464,7 +472,7 @@
       },
       "answer": {
         "question": "How much does it cost to receive a Canine Companions service dog?",
-        "answer": "There is no charge to receive a Canine Companions service dog, and all follow-up services are provided free of charge to the recipient [1, 3]. However, clients and graduates are responsible for costs associated with the daily care of the dog for the life of the placement, including food, grooming, and routine veterinary or medical expenses [2, 3]. Additionally, students are responsible for their own transportation to and from the regional training center and their meals during Team Training [3].",
+        "answer": "There is no charge to receive a Canine Companions service dog, and all follow-up services are provided free of charge [1, 3, 4]. Program participants are not responsible for the costs of breeding, raising, and training the dog [1]. However, graduates and clients are responsible for the ongoing care costs associated with the dog for the life of the placement, including food, grooming, and routine veterinary or medical care [2, 3, 5]. Additionally, students are responsible for their own transportation to and from the regional training center and their meals during Team Training [3, 4].",
         "answered": true,
         "citations": [
           {
@@ -490,6 +498,22 @@
             "section_heading": "Is there a fee to receive an service dog from Canine Companions?",
             "snippet": "No, Canine Companions service dogs and all follow-up services are provided free of charge to the recipient. Students are responsible for their transportation to and from the regional training center and their meals durin",
             "similarity": 0.893826260242803
+          },
+          {
+            "source_id": 4,
+            "page_url": "https://canine.org/faqs/",
+            "page_title": "FAQs",
+            "section_heading": "Q: Is there a fee to receive an service dog from Canine Companions?",
+            "snippet": "Answer\n\nNo, Canine Companions service dogs and all follow-up services are provided free of charge to the recipient. Students are responsible for their transportation to and from the regional training center and their mea",
+            "similarity": 0.890474539142619
+          },
+          {
+            "source_id": 5,
+            "page_url": "https://canine.org/service-dogs/facility-dogs/",
+            "page_title": "Facility Dogs",
+            "section_heading": "What does it cost to receive a Canine Companions service dog?",
+            "snippet": "There’s no charge for a Canine Companions service or facility dog. However, clients are responsible for the daily needs, food, grooming and medical care of the dog for the life of the placement. See our donate page to le",
+            "similarity": 0.877883181319622
           }
         ],
         "retrieved_chunks": [
@@ -534,7 +558,7 @@
             "similarity": 0.877883181319622
           }
         ],
-        "latency_ms": 1547.000000020489
+        "latency_ms": 14952.99999997951
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -556,7 +580,7 @@
       },
       "answer": {
         "question": "What is the minimum age for a child to be eligible for a Canine Companions service dog?",
-        "answer": "To be eligible for a Canine Companions service dog, a child applicant must be at least 5 years of age [1].",
+        "answer": "The minimum age for a child to be eligible for a Canine Companions service dog is 5 years of age [1, 4].",
         "answered": true,
         "citations": [
           {
@@ -566,6 +590,14 @@
             "section_heading": "Children",
             "snippet": "dependence. Examples of disabilities served are cerebral palsy, muscular dystrophy, autism and Down syndrome. Service dogs placed with children can:\n\nMake the recipient’s physical life easier, boost their confidence, as ",
             "similarity": 0.86684913641782
+          },
+          {
+            "source_id": 4,
+            "page_url": "https://canine.org/service-dogs/who-we-serve/",
+            "page_title": "Who We Serve",
+            "section_heading": "Children",
+            "snippet": "Children aged five or older are placed with service dogs trained to perform physical tasks like retrieving dropped items, applying deep pressure, opening doors and more, under the guidance of the facilitator. The facilit",
+            "similarity": 0.821545824457466
           }
         ],
         "retrieved_chunks": [
@@ -610,7 +642,7 @@
             "similarity": 0.815132677555229
           }
         ],
-        "latency_ms": 5905.999999959022
+        "latency_ms": 1343.9999999827705
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -684,7 +716,7 @@
             "similarity": 0.815272092819359
           }
         ],
-        "latency_ms": 4891.00000000326
+        "latency_ms": 4281.0000000172295
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -726,6 +758,14 @@
             "similarity": 0.861198520528808
           },
           {
+            "id": 2249,
+            "page_url": "https://canine.org/news/8000th-service-dog-team/",
+            "page_title": "Canine Companions Celebrates the Placement of Its 8,000th Service Dog Team ",
+            "section_heading": "",
+            "content": "because of the years of hard work and support from volunteers, donors, clients and our amazing staff.” said Paige Mazzoni, CEO of Canine Companions.\n\nTo prepare for their essential roles, Canine Companions service dogs are nurtured by loving volunteer canine caretakers before spending 18 months with dedicated puppy raisers across the country. Each dog then undergoes six months of professional training, where they learn up to 45 skills, including retrieving items, pulling wheelchairs, and providing support for individuals experiencing PTSD.",
+            "similarity": 0.806859698160321
+          },
+          {
             "id": 35,
             "page_url": "https://canine.org/llm-view/",
             "page_title": "Official information about Canine Companions",
@@ -748,17 +788,9 @@
             "section_heading": "What is Canine Companions graduate support program?",
             "content": "Canine Companions has a comprehensive and participatory program to ensure the ongoing success of its working teams. Throughout the working life of the dogs, graduates periodically return to campus with their dogs for public certification, workshops, seminars and reunions.\n\nIn addition, Canine Companions instructors and graduates communicate on an on-going basis through correspondence, reports and by providing advice via phone and email. Instructors also travel into the field to conduct workshops and to resolve specific training or behavioral problems in the graduate’s home and/or workplace environment.\n\nCanine Companions maintains ownership of the service dog even after placement is made. A graduate is personally and financially responsible for the service dog’s care and maintenance, including food and veterinary services.",
             "similarity": 0.795550844269058
-          },
-          {
-            "id": 857,
-            "page_url": "https://canine.org/faqs/",
-            "page_title": "FAQs",
-            "section_heading": "Q: What is the training process for a Canine Companions service dog?",
-            "content": "Answer\n\nEach Canine Companions dog spends the first year-and-a-half with a volunteer puppy raiser, learning basic commands and socializing in public and private settings. Once the puppy raiser returns the puppy to Canine Companions, it enters professional training at a regional training center for six to nine months, where it will go through professional training and learn advanced commands that will support the work of a service dog.",
-            "similarity": 0.789055543248873
           }
         ],
-        "latency_ms": 2218.9999999827705
+        "latency_ms": 5797.000000020489
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -778,7 +810,7 @@
       },
       "answer": {
         "question": "Does Canine Companions place service dogs for PTSD with people who are not military veterans?",
-        "answer": "No, Canine Companions only places service dogs for PTSD with military veterans due to the organization's capacity and the demand for their service dogs.",
+        "answer": "No, Canine Companions only places service dogs for PTSD with military veterans due to organizational capacity and demand [1].",
         "answered": true,
         "citations": [
           {
@@ -832,7 +864,7 @@
             "similarity": 0.832685262080932
           }
         ],
-        "latency_ms": 1203.0000000377186
+        "latency_ms": 4280.999999959022
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -852,7 +884,7 @@
       },
       "answer": {
         "question": "What sounds are Canine Companions hearing dogs trained to alert to?",
-        "answer": "Canine Companions hearing dogs are trained to alert to important environmental sounds commonly missed by people who are deaf or hard of hearing, such as smoke alarms, timers, doorbells, alarm clocks, a phone ringing, or a person calling the handler's name. They can also be trained for customized sounds important to the handler's lifestyle, including a baby crying, a tea kettle whistle, running water from a faucet, and emergency vehicle sirens while driving.",
+        "answer": "Canine Companions hearing dogs are trained to alert to important environmental sounds commonly missed by people who are deaf or hard of hearing, such as smoke alarms, timers, doorbells, alarm clocks, a phone ringing, or a person calling the handler's name [1, 4]. Additionally, they can be trained to alert to customized sounds important to the handler's lifestyle and environment, including a baby crying, a tea kettle whistle, running water from a faucet, and emergency vehicle sirens while driving [1].",
         "answered": true,
         "citations": [
           {
@@ -914,7 +946,7 @@
             "similarity": 0.807677720604467
           }
         ],
-        "latency_ms": 5702.999999979511
+        "latency_ms": 18250.0
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -935,7 +967,7 @@
       },
       "answer": {
         "question": "In what professional settings do Canine Companions facility dogs work?",
-        "answer": "Canine Companions facility dogs work in professional settings such as health care (or healthcare), visitation, education, and criminal justice [3, 4, 5].",
+        "answer": "Canine Companions facility dogs work in professional settings such as healthcare, visitation, education [3], and criminal justice [4, 5].",
         "answered": true,
         "citations": [
           {
@@ -1005,7 +1037,7 @@
             "similarity": 0.811352035338712
           }
         ],
-        "latency_ms": 5047.000000020489
+        "latency_ms": 1407.0000000065193
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
@@ -1027,9 +1059,18 @@
       },
       "answer": {
         "question": "How long is the Team Training class at a Canine Companions training center?",
-        "answer": "I couldn't find an answer in the provided sources.",
-        "answered": false,
-        "citations": [],
+        "answer": "The Team Training class at a Canine Companions training center is a two-week class where individuals participate after going through an application and interview process to be matched with a service dog [5].",
+        "answered": true,
+        "citations": [
+          {
+            "source_id": 5,
+            "page_url": "https://canine.org/news/8000th-service-dog-team/",
+            "page_title": "Canine Companions Celebrates the Placement of Its 8,000th Service Dog Team ",
+            "section_heading": "",
+            "snippet": "raining, where they learn up to 45 skills, including retrieving items, pulling wheelchairs, and providing support for individuals experiencing PTSD.\n\nAfter going through a thorough application and interview process, indi",
+            "similarity": 0.795350085580392
+          }
+        ],
         "retrieved_chunks": [
           {
             "id": 857,
@@ -1064,19 +1105,19 @@
             "similarity": 0.799745404826601
           },
           {
-            "id": 816,
-            "page_url": "https://canine.org/service-dogs/faqs/",
-            "page_title": "Service Dog FAQs",
-            "section_heading": "What is a typical day like in Team Training?",
-            "content": "The day usually goes from 9:00 AM- 4:00 PM with a couple 15 minute breaks and an hour lunch break during the day. Due to the class structure and the amount of information we go through in a short amount of time, we are unable to deviate from the class schedule.",
-            "similarity": 0.790354653723763
+            "id": 2250,
+            "page_url": "https://canine.org/news/8000th-service-dog-team/",
+            "page_title": "Canine Companions Celebrates the Placement of Its 8,000th Service Dog Team ",
+            "section_heading": "",
+            "content": "raining, where they learn up to 45 skills, including retrieving items, pulling wheelchairs, and providing support for individuals experiencing PTSD.\n\nAfter going through a thorough application and interview process, individuals with disabilities participate in a two-week Team Training class. During this time, they are matched with a service dog that meets their specific needs, resulting in an impressive 98% success rate in human-canine partnerships. This ensures that their clients receive effective support that significantly improves their quality of life.\n\nThe investment for each service dog and ongoing support exceeds $50,000 but because of Canine Companions’ generous donors, clients never incur any costs for these incredible partnerships.\n\nWatch the recordings of Canine Companions’ six graduation ceremonies at canine.org/graduation .",
+            "similarity": 0.795350085580392
           }
         ],
-        "latency_ms": 7016.00000000326
+        "latency_ms": 8531.00000001723
       },
       "recall_hit": true,
       "reciprocal_rank": 1.0,
-      "refusal_correct": false,
+      "refusal_correct": true,
       "citations_valid": true
     },
     {
@@ -1146,7 +1187,7 @@
             "similarity": 0.790405057145104
           }
         ],
-        "latency_ms": 1125.0
+        "latency_ms": 3311.9999999762513
       },
       "recall_hit": true,
       "reciprocal_rank": 0.25,
@@ -1208,7 +1249,7 @@
             "similarity": 0.57089795361369
           }
         ],
-        "latency_ms": 7280.999999959022
+        "latency_ms": 1000.0
       },
       "recall_hit": null,
       "reciprocal_rank": null,
@@ -1270,7 +1311,7 @@
             "similarity": 0.652764112595738
           }
         ],
-        "latency_ms": 1078.0000000377186
+        "latency_ms": 7766.00000000326
       },
       "recall_hit": null,
       "reciprocal_rank": null,
@@ -1332,7 +1373,7 @@
             "similarity": 0.725844600494667
           }
         ],
-        "latency_ms": 6937.999999965541
+        "latency_ms": 6688.000000023749
       },
       "recall_hit": null,
       "reciprocal_rank": null,
@@ -1362,6 +1403,14 @@
             "similarity": 0.66592299964798
           },
           {
+            "id": 2293,
+            "page_url": "https://canine.org/news/eukanuba-and-canine-companions-extend-30-year-partnership/",
+            "page_title": "Eukanuba and Canine Companions Extend 30+ Year Legacy; Expanded Partnership Includes VCA Animal Hospitals",
+            "section_heading": "",
+            "content": "artnership will now include VCA Animal Hospitals, the global leader of comprehensive veterinary services and proudly part of Mars Veterinary Health.\n\nSince 1991, Canine Companions has trusted Eukanuba premium formulas to support all stages of development of the dogs in their program. From gestational support in utero, through puppy growth, development and training, and as expertly trained adult service dogs, Eukanuba nutrition is continuing to support the unique physical and mental performance of these service dogs that are critical to their successful daily performance.\n\nFor service dogs, performance is a lifelong endeavor, and Eukanuba knows nutrition is critical from start of life, which is why the diet delivers a tailored nutrition profile for service dog needs. Working dogs and those in training can both benefit from DHA and antioxidants to support brain health and development.",
+            "similarity": 0.660655183479717
+          },
+          {
             "id": 1587,
             "page_url": "https://canine.org/news/eukanuba-celebrates-3rd-annual-giving-campaign-supporting-national-service-dog-month/",
             "page_title": "Eukanuba Celebrates 3rd Annual Giving Campaign Supporting National Service Dog Month",
@@ -1370,31 +1419,23 @@
             "similarity": 0.658930779195067
           },
           {
-            "id": 1568,
-            "page_url": "https://canine.org/news/support-canine-companions-with-eukanuba-this-veterans-day/",
-            "page_title": "Support Canine Companions With Eukanuba This Veterans Day",
+            "id": 2226,
+            "page_url": "https://canine.org/news/eukanuba-and-canine-companions-celebrate-national-service-dog-month/",
+            "page_title": "Eukanuba and Canine Companions Celebrate National Service Dog Awareness Month with New “Feed Eukanuba, Fuel Independence” Campaign",
             "section_heading": "",
-            "content": "od partner, Eukanuba provides premium nutrition to support dogs throughout their journey, from puppyhood and training to their work as service dogs.\n\nFor veterans with disabilities, a Canine Companions service dog can provide trained assistance with everyday tasks, supporting greater independence and confidence. Eukanuba’s continued partnership helps support the dogs whose skills and dedication make these life-changing partnerships possible.\n\nMark your calendar for Nov. 1–15 and join Eukanuba in supporting Canine Companions this Veterans Day. By purchasing a qualifying bag of Eukanuba during the campaign period, you can help support expertly trained service dogs and the people who rely on them.\n\nShop Eukanuba products and learn more about its partnership with Canine Companions. **",
-            "similarity": 0.647531747818012
+            "content": "ST. CHARLES, MO. & SANTA ROSA, CA (September 5, 2024) – EUKANUBA™, a division of Mars, Incorporated and a leader in premium performance nutrition for sporting, working and service dogs, will celebrate National Service Dog Awareness Month this September by launching “Feed Eukanuba, Fuel Independence,” a campaign focused on raising money for long-time partner Canine Companions to increase the number of trained and placed service dogs. From September 1, 2024, to December 31, 2024, Eukanuba will donate $20 per bag of Eukanuba dog food 28lb or larger purchased and funds will be donated directly to Canine Companions.* Canine Companions is the originator of the concept of service dogs and has provided more dogs to people with disabilities than any other organization.",
+            "similarity": 0.654512868159852
           },
           {
-            "id": 1722,
-            "page_url": "https://canine.org/news/april-2026-enews/",
-            "page_title": "April 2026 eNews",
-            "section_heading": "What’s New With Eukanuba",
-            "content": "Our partner, Eukanuba, is updating its packaging and refining product lines to make formulas easier to understand and shop. New designs, clearer benefit icons and adjusted bag sizes will roll out in phases online and in stores, while maintaining the trusted formulas and familiar breed imagery you know.\n\nLearn more.",
-            "similarity": 0.646953859743735
-          },
-          {
-            "id": 1609,
-            "page_url": "https://canine.org/news/eukanuba-sdm-support/",
-            "page_title": "Eukanuba Supports Canine Companions During National Service Dog Month",
+            "id": 1979,
+            "page_url": "https://canine.org/news/eukanuba-30-years-service-dogs/",
+            "page_title": "Eukanuba and Longtime Partner Canine Companions Celebrate 50 Years of Service Dogs  ",
             "section_heading": "",
-            "content": "This September, longtime Canine Companions partner Eukanuba is once again helping fuel greater independence for people with disabilities.\n\nDuring National Service Dog Month, Eukanuba will donate $5 to Canine Companions for every purchase of any Eukanuba product, up to $80,000.* The funds raised will support our mission to provide expertly trained service dogs to people with disabilities at no cost to recipients.\n\nEukanuba has been a dedicated partner of Canine Companions for more than 35 years and serves as our exclusive dog food partner. With a shared belief in the extraordinary potential of dogs, Eukanuba provides premium nutrition to help support our puppies and service dogs throughout their journey from puppyhood to placement and beyond.",
-            "similarity": 0.644952735605683
+            "content": "ren, adults and veterans with disabilities and providing specialized support to professionals working in healthcare, education and criminal justice.\n\nFor more than 30 years, Canine Companions and Eukanuba have been dedicated to a mutual commitment to provide premium nutrition through all stages of life, developing an understanding of the relationship between this nutrition and the unique physical and mental performance of Canine Companions puppies and service dogs.\n\n“Fifty years of service dogs means 50 years of life-changing bonds between task-trained service dogs and their recipients,” said Jason Taylor, vice president, Eukanuba. “Eukanuba is honored to support both the ongoing legacy and daily nutritional needs of Canine Companions dogs through all stages of development and celebrate the impact they make, particularly during this milestone year.”",
+            "similarity": 0.649622836686571
           }
         ],
-        "latency_ms": 1562.000000034459
+        "latency_ms": 1295.9999999729916
       },
       "recall_hit": null,
       "reciprocal_rank": null,
@@ -1416,6 +1457,30 @@
         "citations": [],
         "retrieved_chunks": [
           {
+            "id": 2243,
+            "page_url": "https://canine.org/news/unleash-justice-put-an-end-to-service-dog-scams/",
+            "page_title": "Unleash Justice: Put an End to Service Dog Scams ",
+            "section_heading": "",
+            "content": "ending legislation. Specifically, we want legislators to add easy-to-find, clear definitive language about service dog misrepresentation to the ADA:\n\nThe right to be accompanied by a trained service dog is a benefit permitted to a person with a disability to increase access and inclusion in public places. Misrepresentation of a disability to gain benefits is against Federal law.\n\nPetition signers are standing up for the rights of all people with disabilities who need service dogs and holding these scammers accountable. This change could ensure that the wagging tail on your next flight, the pup sitting under the table at your favorite restaurant or the dog walking down the produce aisle is there helping someone with a disability live their life independently. Together, let’s unleash justice and make a difference for all service dog users.\n\nPlease sign today * and make your voice heard!",
+            "similarity": 0.746566854315035
+          },
+          {
+            "id": 2239,
+            "page_url": "https://canine.org/news/unleash-justice-put-an-end-to-service-dog-scams/",
+            "page_title": "Unleash Justice: Put an End to Service Dog Scams ",
+            "section_heading": "",
+            "content": "Santa Rosa, California – Imagine someone pretending to have experienced a life-altering injury or illness just to skip the line at a theme park. It sounds unbelievable, right? But as shown time and again on major news outlets, that’s exactly what people are doing when they pose their pet dog as a service dog to gain access to airplanes, restaurants and other places pet dogs are not allowed. People who bring fraudulent service dogs in public are making it difficult for real people with disabilities who rely on legitimate service dogs to access the support they need.",
+            "similarity": 0.739571834295998
+          },
+          {
+            "id": 2240,
+            "page_url": "https://canine.org/news/unleash-justice-put-an-end-to-service-dog-scams/",
+            "page_title": "Unleash Justice: Put an End to Service Dog Scams ",
+            "section_heading": "",
+            "content": "ervice dogs in public are making it difficult for real people with disabilities who rely on legitimate service dogs to access the support they need.\n\nAirlines finally cracked down on fake service animals after passengers brought on board kangaroos, peacocks, snakes and out of control pet dogs. Thousands of stores and grocers have been refusing all animals – including real service dogs – from entering because too many fraudulent “service animals” have urinated on expensive furnishings, contaminated food, bitten staff and driven away paying customers.\n\nUnfortunately, loopholes in the Americans with Disabilities Act (ADA) and vague language about the rights of people with disabilities who rely on service dogs have made it easy for scammers to exploit the system.",
+            "similarity": 0.732232051792397
+          },
+          {
             "id": 1910,
             "page_url": "https://canine.org/news/lawsuit-against-uber-for-discrimination-against-customers-with-service-dogs/",
             "page_title": "Canine Companions Applauds Department of Justice Lawsuit against Uber for Discrimination against Customers with Service Dogs   ",
@@ -1430,33 +1495,9 @@
             "section_heading": "",
             "content": "omplaints by Canine Companions client Ryan Honick in the $125 million suit filed in the U.S. District Court for the Northern District of California.\n\nThe Department’s civil complaint alleges that Uber and its drivers routinely refuse to serve individuals with disabilities ; impose surcharges by charging cleaning fees for service animal shedding and cancellation fees to riders whom Uber has unlawfully denied service; and refuse to reasonably modify Uber’s policies, practices, or procedures, where necessary, to avoid discriminating against riders with disabilities, including by denying individuals with mobility disabilities the option to sit in the front seat when needed. Due to Uber’s ride denials, individuals with disabilities have experienced significant delays, missed appointments, and have been left stranded in inclement weather.",
             "similarity": 0.716344836956605
-          },
-          {
-            "id": 1970,
-            "page_url": "https://canine.org/news/canine-companions-calls-for-support/",
-            "page_title": "Canine Companions calls for support of assistance dog handlers facing daily exclusion, discrimination and anxiety",
-            "section_heading": "",
-            "content": "public transport; demands to verify or justify their dogs; fake assistance dogs; emotional and behavioral impact; and infringement of human rights.\n\nThe USA, UK, Canada and Australia rank among the most unfriendly countries for handlers with assistance dogs, despite having some of the most robust disability and discrimination laws.\n\n“The repercussions of a handler being denied entry with their assistance dog extend way beyond immediate practical inconveniences,” says Mazzoni. “The emotional and subsequent behavioral impact of these experiences can last a long time. On top of living with a physical or psychological disability, many handlers feel unwelcome, frustrated and anxious.”\n\nResponses suggest the worst places for access include restaurants and cafes (56%); hotels and other accommodation (28%); medical facilities (28%); and grocery stores (19%).",
-            "similarity": 0.715397157806281
-          },
-          {
-            "id": 1913,
-            "page_url": "https://canine.org/news/lawsuit-against-uber-for-discrimination-against-customers-with-service-dogs/",
-            "page_title": "Canine Companions Applauds Department of Justice Lawsuit against Uber for Discrimination against Customers with Service Dogs   ",
-            "section_heading": "",
-            "content": "time. I’m reacting to years of inaction, broken complaint systems, and companies like Uber failing to enforce their own nondiscrimination policies.”\n\nEventually, Honick stopped being surprised and started budgeting for it. He called it rejection time — building in an extra 30 to 60 minutes just to find a driver who wouldn’t violate his rights. When he started documenting these denials publicly, the pushback was instant. People said he was overreacting; that he sounded angry; that maybe he should just leave the dog at home. But Lovey isn’t optional. And access shouldn’t be conditional.",
-            "similarity": 0.711640625640287
-          },
-          {
-            "id": 1914,
-            "page_url": "https://canine.org/news/lawsuit-against-uber-for-discrimination-against-customers-with-service-dogs/",
-            "page_title": "Canine Companions Applauds Department of Justice Lawsuit against Uber for Discrimination against Customers with Service Dogs   ",
-            "section_heading": "",
-            "content": "overreacting; that he sounded angry; that maybe he should just leave the dog at home. But Lovey isn’t optional. And access shouldn’t be conditional.\n\n“This complaint underscores the United States’ commitment to enforcing the ADA’s promise of equal access,” says U.S. Attorney Craig H. Missakian of the Northern District of California. The lawsuit seeks a court order to force Uber to stop discriminating against individuals with disabilities, to modify its policies to comply with the ADA, and to train its staff and drivers on the ADA. In addition to the monetary damages to compensate aggrieved individuals subjected to Uber’s discrimination, the lawsuit demands that Uber pay a civil penalty to vindicate the public’s interest in eliminating disability discrimination.\n\nRead the full DOJ press release by clicking this link . **",
-            "similarity": 0.711131662788434
           }
         ],
-        "latency_ms": 5468.9999999827705
+        "latency_ms": 4657.000000006519
       },
       "recall_hit": null,
       "reciprocal_rank": null,
@@ -1478,6 +1519,30 @@
         "citations": [],
         "retrieved_chunks": [
           {
+            "id": 2637,
+            "page_url": "https://canine.org/news/service-dog-has-a-nose-for-healing/",
+            "page_title": "This service dog has a nose for healing",
+            "section_heading": "Peru, a golden retriever, works with therapists to support patients through recovery",
+            "content": ". The 3-year-old dog knows 51 commands and can turn on lights, close drawers and pick up keys, among other activities, using her nose, mouth and paw\n\nUnlike a therapy dog whose job is to provide comfort, Peru is a working dog involved in patients’ treatment and rehab goals. She can kick a soccer ball, retrieve rings in a tossing game or tap a balloon back and forth with a patient, says Heather Tropiano, a rehabilitation psychologist and Peru’s handler at the Adventist rehab unit, which moved to Adventist HealthCare White Oak Medical Center in Silver Spring in December.",
+            "similarity": 0.669658006039969
+          },
+          {
+            "id": 2634,
+            "page_url": "https://canine.org/news/service-dog-has-a-nose-for-healing/",
+            "page_title": "This service dog has a nose for healing",
+            "section_heading": "Peru, a golden retriever, works with therapists to support patients through recovery",
+            "content": "By Caralee Adams | Bethesda, MD\n\nIt was a dog that landed Peggy Smith in the hospital with extensive injuries and another dog that helped her recover enough to go home.\n\nLate one night in May 2021, Smith was taking her 7-year-old Plott hound outside on a retractable leash when the dog unexpectedly lunged for something. The 76-year-old University Park resident flew down two steps and landed in her backyard. After nearly two weeks in a hospital recovering from a head injury, a cracked collarbone and broken ribs, she moved to Adventist HealthCare Rehabilitation in Takoma Park for two weeks of inpatient therapy. There, she was paired with Peru, a golden retriever that she says provided encouragement—and a needed distraction—as she regained her strength.",
+            "similarity": 0.650668999512852
+          },
+          {
+            "id": 1996,
+            "page_url": "https://canine.org/news/nash-seattle-childrens-hospitals/",
+            "page_title": "Meet Nash! Seattle Children’s Hospital’s ‘Golden Boy’",
+            "section_heading": "",
+            "content": "Meet Nash, the beloved facility dog at Seattle Children’s Hospital! From lending a paw in physical therapy to offering comfort during tough moments, he’s more than just a helper—he’s helping children and families heal. Nash brightens patients’ days by assisting in their physical therapies, allowing them to clean his paws, brush his teeth and groom his fur, which in turn gives them an opportunity to work on improving their fine motor skills.",
+            "similarity": 0.647626897834129
+          },
+          {
             "id": 956,
             "page_url": "https://canine.org/donate/partnerships/paw-patrol/",
             "page_title": "Paw Patrol",
@@ -1492,33 +1557,9 @@
             "section_heading": "What should I do if I meet someone with an assistance dog?",
             "content": "You can admire the person with their assistance dog from afar but if you’d like to learn more, you can approach and speak to the person directly. Most handlers do not mind talking about assistance dogs and their dog specifically if they have the time. In fact, they often enjoy it! But be sure to ask before petting or speaking directly to the dog. The dog needs permission from its human partner before interacting with you.",
             "similarity": 0.634743068027437
-          },
-          {
-            "id": 1931,
-            "page_url": "https://canine.org/news/dog-parents-are-happier/",
-            "page_title": "New Data Says Dog Parents Are Happier",
-            "section_heading": "",
-            "content": "US adults conducted in June 2025 by YouGov to celebrate the 50 th anniversary of Canine Companions:\n\nAmericans agree that life is better with a dog\n\n87% of Americans agree that caring for a dog gives people a sense of purpose and fulfillment\n\n77% of Americans agree that having a dog helps people get out and engage in more social activities\n\n76% of Americans agree that having a dog helps people bring joy to others\n\n72% of Americans agree that having a dog teaches people how to be better humans\n\n70% of Americans agree that people who have dogs seem happier than others\n\n68% of Americans agree that if everyone had a dog to love, we might be a happier society\n\nCat owners confess: dog owners seem happier\n\n72% of cat owners (84% of dog owners) agree that people who have dogs seem happier than others",
-            "similarity": 0.629711439234154
-          },
-          {
-            "id": 1796,
-            "page_url": "https://canine.org/news/gaston-a-facility-dog-mt-washington-pediatric-hospital/",
-            "page_title": "A very good boy: A day with Gaston, a facility dog at Mt. Washington Pediatric Hospital",
-            "section_heading": "",
-            "content": "ulia Rosenstock, a Mt. Washington Pediatric attending pediatrician. “There are so many things that a kid won’t do for us that they’ll do for a dog.”\n\nLike all of Mt. Washington Pediatric’s therapy dogs, Gaston graduated from the Canine Companions service dog training program in New York. The program teaches dogs to ignore the urge to run after a squirrel or bark at the mailman and instead channel their energy into opening doors, turning on lights and navigating tricky situations with a person with special needs.\n\nThe program, which trains dogs at six sites around the country, enrolls 18-month-old retrievers who h`ave been nurtured by specially trained college students, prison inmates or puppy raisers, said Jessica Reiss, Canine Companions program director for the northeast region.",
-            "similarity": 0.627834301357442
-          },
-          {
-            "id": 960,
-            "page_url": "https://canine.org/donate/partnerships/paw-patrol/",
-            "page_title": "Paw Patrol",
-            "section_heading": "Can I play with your dog?",
-            "content": "Just like asking to pet the dog, you don’t want to touch the dog without asking permission first. This is a distraction and may prevent the dog from tending to its human partner. Be sensitive to the fact that the dog is working and may be in the middle of a command or direction from its partner. Most dogs need to be told “release” from work mode to interact with another person.",
-            "similarity": 0.627616248868929
           }
         ],
-        "latency_ms": 1422.000000020489
+        "latency_ms": 5156.0000000172295
       },
       "recall_hit": null,
       "reciprocal_rank": null,
